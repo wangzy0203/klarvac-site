@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-123.2 -207.5 862.4 1245.0" preserveAspectRatio="none">
+<defs>
+ <filter id="shade" x="-100%" y="-300%" width="300%" height="700%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="22 15"/></filter>
+ <filter id="near" x="-100%" y="-300%" width="300%" height="700%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="8 6"/></filter>
+ <filter id="heel" x="-100%" y="-300%" width="300%" height="700%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.3 1.6"/></filter>
+</defs>
+<g fill="#060e0b">
+<path filter="url(#shade)" opacity=".27" d="M-12 754 300 645 661 723 284 823Z"/>
+<path filter="url(#near)" opacity=".17" d="M27 746 310 670 583 719 296 811Z"/>
+ <ellipse cx="36" cy="748" rx="43.75" ry="6" filter="url(#near)" opacity=".43"/>
+ <ellipse cx="36" cy="746.4" rx="25" ry="3" filter="url(#heel)" opacity=".85"/>
+ <ellipse cx="296" cy="819" rx="47.25" ry="6" filter="url(#near)" opacity=".43"/>
+ <ellipse cx="296" cy="817.4" rx="27" ry="3" filter="url(#heel)" opacity=".85"/>
+ <ellipse cx="570" cy="721" rx="29.75" ry="6" filter="url(#near)" opacity=".43"/>
+ <ellipse cx="570" cy="719.4" rx="17" ry="3" filter="url(#heel)" opacity=".85"/>
+</g>
+</svg>
