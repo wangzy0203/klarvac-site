@@ -57,7 +57,7 @@ function gallery(m){
  <div class="caption" aria-live="polite"><span>01 / 0${m.images.length}</span><span>${e(ui(31))}</span></div>
  </div>
  <dialog id="lightbox" aria-label="${ui(31)}"><button type="button" class="close" aria-label="${ui(34)}" autofocus>${icon('close')}</button>
- <figure><img src="${asset(m.images[0])}" alt="${e(alt(0))}"><figcaption></figcaption></figure></dialog>`
+ <figure>${img(m.images[0],alt(0))}<figcaption></figcaption></figure></dialog>`
 }
 export function product(i){
  const m=models[i],cat=categories[m.group]

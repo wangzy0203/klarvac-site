@@ -43,7 +43,10 @@ export function cards(items,classes=''){
 export function table(rows,title,cls=''){
  return `<table class="${cls}" aria-label="${e(title)}"><tbody>${each(rows,([name,...rest])=>`<tr><th scope="row">${e(name)}</th>${each(rest,s=>`<td>${e(s)}</td>`)}</tr>`)}</tbody></table>`
 }
-const logo=(compact=false)=>`<a href="/" class="logo" aria-label="${e(ui(9))}"><img alt="${brand}" src="/images/${compact?'primary-horizontal':'stacked'}-dark.svg"></a>`
+function logo(compact=false){
+ const [name,w,h]=compact?['primary-horizontal',1120,210]:['stacked',720,378]
+ return `<a href="/" class="logo" aria-label="${e(ui(9))}"><img alt="${brand}" src="/images/${name}-dark.svg" width="${w}" height="${h}"></a>`
+}
 function header(page){
  const menu=`<nav aria-label="${ui(10)}">${each(nav,([s,url])=>link(url,s,'','',page.path.startsWith(url)?'aria-current="'+(page.path===url?'page':'location')+'"':''))}</nav>${dl(downloadText,'rail-download')}`
  return `<a class="skip" href="#main">${ui(8)}</a>
@@ -73,12 +76,12 @@ function crumbs(page){
  return chain
 }
 function schema(page){
- const publisher={'@type':'Organization',name:brand,legalName:brand,url:host+'/',logo:host+'/images/primary-horizontal-dark.svg',email,telephone:phone}
+ const publisher={'@type':'Organization',name:brand,legalName:brand,url:host+'/',logo:host+'/apple-touch-icon.png',email,telephone:phone}
  const type=(t)=>({'@type':t,name:page.title,url:page.url,description:page.description})
  if(!page.idx)return [publisher,{...type('WebSite'),name:brand,publisher:{'@type':'Organization',name:brand}}]
  const trail={'@type':'BreadcrumbList',itemListElement:crumbs(page).map(([name,url],i)=>({'@type':'ListItem',position:i+1,name,item:host+url}))}
  const a=articles.find(a=>a.path===page.path)
- if(a)return [trail,{...type('Article'),headline:a.title,author:publisher,publisher,datePublished:a.date,image:share,mainEntityOfPage:page.url}]
+ if(a)return [trail,{...type('Article'),headline:a.title,author:publisher,publisher,datePublished:a.date,dateModified:a.date,image:share,mainEntityOfPage:page.url}]
  if(page.idx===18)return [trail,{...type('FAQPage'),mainEntity:faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}]
  return [trail,type('WebPage')]
 }

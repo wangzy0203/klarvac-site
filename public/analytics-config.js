@@ -1,7 +1,8 @@
 'use strict'
 ;(()=>{
- const config=Object.freeze({GA4_MEASUREMENT_ID: "", CLARITY_PROJECT_ID: ""})
- if(location.hostname !== "klarvac.com")return
+ const config=Object.freeze({GA4_MEASUREMENT_ID: "G-GK6Q8RCRSJ", CLARITY_PROJECT_ID: "zy08r6k52g"})
+ const production=location.hostname === "klarvac.com"
+ if(!production)return
  const {GA4_MEASUREMENT_ID:ga,CLARITY_PROJECT_ID:cl}=config
  const useGA=/^G-[A-Z0-9]{10}$/.test(ga),useClarity=/^[a-z0-9]{8,16}$/.test(cl)
  if(!useGA&&!useClarity)return

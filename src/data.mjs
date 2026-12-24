@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 const load = f => fs.readFileSync(new URL(f,import.meta.url),'utf8')
 export const catalog = JSON.parse(load('catalog.json'))
 export const dimensions = JSON.parse(load('images.json'))
-const {fields,headings} = JSON.parse(load('content.json'))
+const {fields,headings,llms} = JSON.parse(load('content.json'))
 export const values = n => fields[n] ?? assert.fail('Missing entry '+n)
 export const txt = (n,k=0) => values(n)[k] ?? assert.fail('Missing copy at '+n+':'+k)
 export const bold = n => headings[n] ?? assert.fail('Missing heading '+n)
@@ -45,7 +45,7 @@ export const articles=[264,274,283].map((n,i)=>{
   sections:rows(n+4,i===0?4:3).map(([s],j)=>[bold(n+4+j),s])}
 })
 export const date=articles[0].date
-export const llms=load('../public/llms.txt')
+export {llms}
 export function fullText(){
  const matrix=rows(226,3).map(r=>r.join(' | '))
  return [
