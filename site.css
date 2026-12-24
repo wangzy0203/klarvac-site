@@ -56,6 +56,7 @@ main *,footer *{min-width:0}
 .rail,.top,#dock{position:fixed;z-index:10}
 .rail{inset:0 auto 0 0;width:224px;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:26px;padding:clamp(28px,6.3vh,90px) 26px 32px;overflow:auto;animation:rail-in .32s var(--ease)}
 .rail .logo{width:154px;align-self:center}
+.rail .logo img{width:auto}
 .rail nav,#drawer nav{display:grid;align-content:center;gap:clamp(4px,1.2vh,16px)}
 .rail nav a,#drawer nav a{display:flex;align-items:center;position:relative;padding:8px 0 8px 10px;min-height:46px;font-size:18px;font-weight:530;letter-spacing:-.028em}
 .rail nav a:before,#drawer nav a:before{content:"";position:absolute;left:-7px;width:2px;height:22px;background:var(--yellow);opacity:0;transition:opacity .18s,translate .26s var(--ease);translate:0 5px}
