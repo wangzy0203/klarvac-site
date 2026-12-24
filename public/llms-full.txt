@@ -1,0 +1,261 @@
+# KLARVAC
+Vacuum Oil Purification for Power and Industrial Systems.
+KLARVAC | Vacuum Oil Purification & Transformer Purifiers — https://klarvac.com/
+Industrial Oil Purifiers & Filter Carts | KLARVAC — https://klarvac.com/products/
+Mobile Hydraulic & Lube Oil Filter Carts | KLARVAC — https://klarvac.com/products/mobile-filter-carts/
+Coalescing & Vacuum Oil Dehydration Purifiers | KLARVAC — https://klarvac.com/products/coalescing-vacuum-purifiers/
+High-Vacuum Transformer Oil Purifiers | KLARVAC — https://klarvac.com/products/transformer-oil-purifiers/
+KV-FC40 Compact Hydraulic Oil Filter Cart | KLARVAC — https://klarvac.com/products/kv-fc40/
+KV-FC100 Dual-Housing Mobile Oil Filter Cart | KLARVAC — https://klarvac.com/products/kv-fc100/
+KV-HV50 High-Viscosity Gear Oil Filter Cart | KLARVAC — https://klarvac.com/products/kv-hv50/
+KV-CD60 Coalescing Oil-Water Separator | KLARVAC — https://klarvac.com/products/kv-cd60/
+KV-VD60 Vacuum Dehydration Oil Purifier | KLARVAC — https://klarvac.com/products/kv-vd60/
+KV-VD150 High-Flow Turbine Oil Purifier | KLARVAC — https://klarvac.com/products/kv-vd150/
+KV-TV3000 Open High-Vacuum Transformer Purifier | KLARVAC — https://klarvac.com/products/kv-tv3000/
+KV-TV6000 Weatherproof Transformer Oil Purifier | KLARVAC — https://klarvac.com/products/kv-tv6000/
+KV-TV12000T Trailer Transformer Oil Purifier | KLARVAC — https://klarvac.com/products/kv-tv12000t/
+KV-EL Matched OEM Filter Elements & Seals | KLARVAC — https://klarvac.com/products/kv-el/
+Oil Purification Industry Applications | KLARVAC — https://klarvac.com/applications/
+Manufacturing, Testing & Quality Since 1973 | KLARVAC — https://klarvac.com/about/
+Substation & Industrial Field Applications | KLARVAC — https://klarvac.com/cases/
+2026 Catalog, Engineering Guides & FAQ | KLARVAC — https://klarvac.com/resources/
+Single vs. Double-Stage Vacuum Oil Purifiers | KLARVAC — https://klarvac.com/resources/single-vs-double-stage-vacuum-transformer-oil-purifier/
+Coalescing vs. Vacuum Oil Dehydration Guide | KLARVAC — https://klarvac.com/resources/coalescing-vs-vacuum-dehydration-turbine-hydraulic-oil/
+ISO 4406, IEC 60422 & ASTM D1816 Sizing Guide | KLARVAC — https://klarvac.com/resources/iso-4406-iec-60422-oil-cleanliness-sizing-guide/
+Request a Quote & Engineering Sizing | KLARVAC — https://klarvac.com/contact/
+Privacy Policy | KLARVAC — https://klarvac.com/privacy/
+
+## KV-FC40 · Compact Single-Housing Portable Hydraulic Oil Filter Cart
+Designed for injection molding shops, compact hydraulic power packs, and workshop maintenance teams, KV-FC40 transfers new drum oil and cleans operating reservoirs down to target ISO 4406 cleanliness without shutting down production machinery.
+Compact two-wheel push frame maneuvers cleanly through narrow plant aisles and tight machine bays.
+Top-load spin-out filter housing and differential pressure gauge simplify element changes with minimal spill.
+Positive-displacement gear pump with relief bypass maintains steady flow across standard hydraulic oil viscosities.
+Model Code | KV-FC40
+Nominal Flow Rate | 40 L/min (32–50 L/min range)
+Filtration Stages | Single fine stage + suction strainer
+Filtration Rating | 1, 3, 5, 10, or 25 micron pleated fiberglass
+Max Working Pressure | 0.6 MPa (relief bypass protected)
+Oil Viscosity Range | 10–320 cSt
+Power Supply | 380V / 415V / 480V, 3-phase, 50/60 Hz (220V single-phase optional)
+Chassis & Finish | Two-wheel push cart; RAL 7012 / RAL 6005 industrial coating
+Reference specifications for standard export build. Final oil cleanliness depends on initial contamination and circulation passes.
+
+## KV-FC100 · Dual-Housing Heavy Mobile Hydraulic & Lube Oil Filter Cart
+Built for steel rolling mills, heavy presses, and mining quarry lubrication stations, KV-FC100 pairs twin vertical filter vessels in series to capture heavy silt load in the primary chamber while polishing fine wear particles in the secondary chamber.
+Two-stage coarse-plus-fine filtration extends fine fiberglass element service life in dirty industrial sumps.
+Heavy tubular steel frame, pneumatic tires, and integrated drip pan handle rough foundry and workshop floors.
+Independent pressure gauges on each housing show real-time element loading for planned maintenance.
+Model Code | KV-FC100
+Nominal Flow Rate | 100 L/min (60–150 L/min range)
+Filtration Stages | Dual-housing series (coarse + fine)
+Filtration Rating | Stage 1: 20–40 micron; Stage 2: 1–10 micron fiberglass
+Max Working Pressure | 0.6 MPa
+Oil Viscosity Range | 10–320 cSt
+Power Supply | 380V / 415V / 480V, 3-phase, 50/60 Hz
+Chassis & Finish | Heavy wheeled cart with drip tray; RAL 7012 / RAL 6005
+Reference specifications for standard export build. Optional particulate counter and quick-disconnect hose kits available.
+
+## KV-HV50 · Pre-Heated High-Viscosity Gear & Lube Oil Filter Cart
+Standard hydraulic carts stall or trip bypass valves on cold ISO VG 320–680 gear oils. KV-HV50 combines a wide-channel slow-speed gear pump with low-watt-density electric pre-heating to filter heavy gearboxes and mill drives reliably.
+Low-surface-load tubular heaters warm heavy oil gently without localized thermal cracking or additive scorching.
+Oversized suction piping and slow-speed gear pump reduce cavitation during cold-start workshop circulation.
+Dual stainless-steel mesh and pleated media vessels separate metallic wear debris from high-viscosity gear lubricants.
+Model Code | KV-HV50
+Nominal Flow Rate | 50 L/min (32–60 L/min viscosity dependent)
+Target Viscosity | 150–680 cSt (ISO VG 220–680 gear & lube oils)
+Pre-Heating System | Low-watt-density interlocked heater, 20–70 °C PID control
+Filtration Rating | 5–25 micron high-collapse fiberglass media
+Max Working Pressure | 0.8 MPa
+Power Supply | 380V / 415V / 480V, 3-phase, 50/60 Hz
+Chassis & Finish | Heavy caster cart with spill base; RAL 7012 / RAL 6005
+Actual circulation rate varies with oil temperature and operating viscosity grade.
+
+## KV-CD60 · Coalescing & Separation Oil-Water Dehydration Purifier
+KV-CD60 strips free and emulsified water from turbine oils, light hydraulic oils, and marine lube circuits using physical coalescing and hydrophobic separation—delivering high water-removal speed with lower power draw than thermal vacuum units.
+Micro-fiber coalescing cartridges merge microscopic water droplets into heavy drops that settle into the lower sump.
+Hydrophobic PTFE-coated separator elements block water carryover while allowing dry filtered oil to pass cleanly.
+Sight glass and automatic water drain interface allow continuous unattended dewatering on wet industrial sumps.
+Model Code | KV-CD60
+Nominal Flow Rate | 60 L/min (3,600 L/h; 30–100 L/min range)
+Purification Process | Pre-filtration + coalescing + hydrophobic separation
+Water Removal Target | Free water <= 100 ppm (demulsifiable oils)
+Filtration Rating | 1–5 micron fine particulate stage
+Operating Temperature | 15–65 °C (optional mild pre-heater for cold climates)
+Power Supply | 380V / 415V / 480V, 3-phase, 50/60 Hz
+Chassis & Finish | Spill-containment steel skid; RAL 7012 / RAL 6005
+Best suited for non-detergent turbine, hydraulic, and light industrial lube oils with good demulsibility.
+
+## KV-VD60 · Hydraulic & Lube Oil Vacuum Dehydration & Degassing Purifier
+When hydraulic, compressor, or gear oils carry dissolved moisture and entrained air that coalescers cannot strip alone, KV-VD60 applies thin-film vacuum evaporation and fine filtration to restore oil dryness below saturation point.
+Packed thin-film vacuum tower maximizes oil surface area for rapid moisture vaporization at moderate 50–65 °C temperatures.
+Interlocked oil pump, heater, float switch, and foam sensor protect oil chemistry during unattended kidney-loop runs.
+Compact wheeled skid footprint connects directly to plant reservoirs or IBC totes for batch oil conditioning.
+Model Code | KV-VD60
+Nominal Flow Rate | 3,600 L/h (60 L/min; 1,800–6,000 L/h range)
+Purification Process | Thin-film vacuum dehydration + degassing + fine filtration
+Working Vacuum | -0.08 to -0.098 MPa
+Heating Control | 20–80 °C PID thermostatic low-watt-density heater
+Filtration Rating | 1–5 micron beta-rated fiberglass elements
+Power Supply | 380V / 415V / 480V, 3-phase, 50/60 Hz
+Chassis & Finish | Mobile caster skid; RAL 7012 / RAL 6005
+Removes free, emulsified, and dissolved water without stripping standard oil-soluble additives.
+
+## KV-VD150 · High-Flow Turbine Oil Coalescing & Vacuum Purifier Skid
+Engineered for steam turbines, gas turbines, and large captive power plants in sugar mills, palm oil mills, and refineries, KV-VD150 handles heavy steam-seal water ingress by pairing coalescing bulk dewatering with continuous vacuum polishing.
+Dual-stage coalescing pre-separator removes bulk emulsified water before the vacuum chamber, cutting energy load.
+Heavy multi-vessel structural skid integrates condensate cooling, fine filtration, and centralized PLC or relay control.
+Continuous online bypass architecture keeps large turbine oil sumps clear of water, air, and oxidation sludge.
+Model Code | KV-VD150
+Nominal Flow Rate | 9,000 L/h (150 L/min; 6,000–9,000 L/h range)
+Purification Process | Coalescing separation + vacuum dehydration + multi-stage fine filtration
+Working Vacuum | -0.08 to -0.098 MPa
+Treated Oil Target | Water <= 50–100 ppm; ISO 4406 fine particulate control
+Heating Control | 20–80 °C PID thermostatic heater bank
+Power Supply | 380V / 415V / 480V, 3-phase, 50/60 Hz
+Chassis & Finish | Heavy structural baseplate skid; RAL 7012 / RAL 6005
+Available with stainless steel wetted piping and PLC touchscreen monitoring for continuous power-plant duty.
+
+## KV-TV3000 · Open Mobile Single/Double-Stage High-Vacuum Transformer Oil Purifier
+Engineered for distribution substations, transformer repair shops, and electrical service contractors, KV-TV3000 performs rapid dehydration, degassing, and fine particulate removal on insulating mineral oil in a compact mobile frame.
+Selectable single-stage or double-stage Roots plus rotary-vane vacuum pumps accelerate dissolved gas and moisture extraction.
+Multi-stage fiberglass fine filtration removes conducting fibers and particles to protect transformer winding insulation.
+Interlocked low-watt-density heaters, infrared foam sensor, and float level control prevent scorching and oil carry-over.
+Model Code | KV-TV3000
+Nominal Flow Rate | 3,000 L/h (50 L/min; 1,800–3,000 L/h range)
+Vacuum System | Single-stage or double-stage (Roots booster + rotary vane)
+Ultimate Vacuum | <= 50 Pa (double-stage configuration)
+Filtration Rating | 1–5 micron fine fiberglass elements
+Target Treated Oil | Moisture <= 5 ppm; Gas <= 0.1%; Dielectric >= 70 kV
+Heating Range | 20–80 °C (PID thermostatic control)
+Power & Finish | 380V / 415V / 480V, 3-phase, 50/60 Hz; Open mobile RAL 7012 / 6005
+Final dielectric strength (IEC 60422 / ASTM D1816 reference methods) depends on initial oil condition and circulation passes.
+
+## KV-TV6000 · Weatherproof Enclosed Double-Stage High-Vacuum Transformer Oil Purifier
+Built for outdoor high-voltage substations, solar and wind step-up yards, and dusty hot climates across the Middle East, Africa, and Southeast Asia, KV-TV6000 encloses the complete double-stage vacuum system inside a lockable weatherproof steel housing.
+Lockable side service doors and gull-wing canopy option shield pumps, gauges, and PLC controls from rain and sand.
+Double-stage Roots booster and rotary-vane vacuum train supports transformer vacuum filling and hot-oil circulation.
+Forklift pockets and top crane lifting lugs simplify rapid rigging onto substation pads and flatbed trucks.
+Model Code | KV-TV6000
+Nominal Flow Rate | 6,000 L/h (100 L/min; 4,500–6,000 L/h range)
+Vacuum System | Double-stage Roots booster + rotary vane pump
+Ultimate Vacuum | <= 50 Pa; Working vacuum -0.085 to -0.099 MPa
+Filtration Rating | 1–3 micron precision fiberglass media
+Target Treated Oil | Moisture <= 5 ppm; Gas <= 0.1%; Dielectric >= 70 kV
+Optional Controls | PLC touchscreen, online moisture sensor, European vacuum pumps
+Enclosure & Power | Lockable rainproof skid; 380V / 415V / 480V, 3-phase, 50/60 Hz
+Suitable for offline transformer oil treatment, commissioning, and vacuum oil filling up to regional utility standards.
+
+## KV-TV12000T · Tandem-Axle Trailer Double-Stage High-Vacuum Transformer Oil Purifier
+Designed for regional power utilities and multi-site transformer maintenance contractors, KV-TV12000T mounts a high-capacity 12,000 L/h double-stage vacuum plant on a road-towable tandem-axle trailer with enclosed weather protection and onboard hose storage.
+Heavy tandem-axle pneumatic-tire chassis with tow bar, spare wheel, and four leveling jacks enables rapid site deployment.
+High-capacity 12,000 L/h throughput cuts outage turnaround time on large power transformers and bulk oil tanks.
+Integrated weatherproof enclosure with rear electrical cabinet and side access doors keeps tools, hoses, and gauges secure.
+Model Code | KV-TV12000T
+Nominal Flow Rate | 12,000 L/h (200 L/min; 6,000–12,000 L/h range)
+Vacuum System | High-capacity double-stage Roots booster + rotary vane train
+Ultimate Vacuum | <= 50 Pa; Working vacuum -0.085 to -0.099 MPa
+Filtration Rating | 1–3 micron multi-cartridge fiberglass bank
+Target Treated Oil | Moisture <= 5 ppm; Gas <= 0.1%; Dielectric >= 70 kV
+Trailer Chassis | Dual-axle towable trailer, spare tire, drawbar, leveling jacks
+Power & Options | 380V / 415V / 480V, 3-phase, 50/60 Hz; cable/hose reels & PLC
+Road-tow specifications, hitch type, and lighting kits can be matched to local yard or highway transfer needs.
+
+## KV-EL · Matched Replacement Filter Elements & Seal Maintenance Kits
+Every KLARVAC purifier relies on accurately matched pressure-drop and media ratings to hold ISO 4406 and dielectric targets. KV-EL kits supply exact-fit pleated fiberglass cartridges, coalescer/separator stages, and Viton/NBR seal sets for all Phase 1 machines.
+Multi-layer pleated micro-fiberglass media provides high dirt-holding capacity and stable beta efficiency under pressure.
+Dedicated coalescer and hydrophobic separator cartridges maintain rapid water break performance in Series 02 units.
+Each new KLARVAC machine ships with a complimentary first-set wear pack, backed by lifetime factory-cost reorder supply.
+Kit Series | KV-EL (Matched exclusively to KLARVAC machines)
+Fine Filter Elements | 1, 3, 5, 10, 25 micron pleated fiberglass (KV-FC / HV / VD / TV)
+Coalescer Elements | Micro-fiber emulsion coalescing cartridges (KV-CD / KV-VD150)
+Separator Elements | Hydrophobic PTFE-mesh water barrier cartridges (KV-CD / KV-VD150)
+Pre-Filter Strainers | Washable stainless steel wire mesh (80–100 micron)
+Seal Maintenance Packs | Viton / NBR O-rings, lid gaskets, and sight-glass seals
+Ordering Basis | Matched by machine serial number or model code
+Dispatch Options | Packed with machine shipment or air-expressed via DHL / FedEx
+KV-EL covers industrial purification elements for KLARVAC systems only; automotive aftermarket filters are not supplied.
+
+## Industrial Manufacturing Foundation Since 1973
+Our manufacturing base was established in 1973 in Xingyang, Zhengzhou, Henan, China. Today, over 400 engineering, fabrication, and quality staff operate across three dedicated campuses covering 100,000 m² (150 mu). KLARVAC draws on this heavy-machinery fabrication base to build standalone oil purification skids engineered for continuous field reliability across more than 50 export markets.
+1973 · Manufacturing Base Founded
+3 Campuses · 100,000 m² / 150 mu
+400+ · Engineering & Production Staff
+50+ · Patented Technologies
+50+ · Export Countries & Regions
+Four-Stage Quality Control & Transparent Factory Inspection
+Before any skid leaves our floor, KLARVAC verifies mechanical tightness, destination electrical wiring, safety interlocks, and live running performance—sharing four milestone visual updates directly with the buyer.
+QC-01 · Incoming Materials & Voltage Specification
+Structural steel plate thickness, welded vessel components, motors, vacuum pumps, and electrical switchgear are verified against the buyer's exact destination power grid (380V / 415V / 480V, 50/60 Hz).
+QC-02 · Weld Tightness & Dimensional Alignment
+Vacuum chambers, filter housings, flange faces, and piping manifolds are checked for weld continuity, seal integrity, and mechanical alignment prior to surface coating.
+QC-03 · Industrial Coating & Safety Interlock Check
+Coated skids are inspected for finish uniformity and RAL color consistency, followed by electrical tests on phase protection, heater-pump interlocks, float level cutoff, foam sensors, and emergency stop circuits.
+QC-04 · Per-Unit Dry-Run & Live Oil-Circulation Trial
+Each finished machine completes vacuum pull-down stability checks and oil-circulation testing with an individual inspection checklist and recorded test video archived per serial number.
+KLARVAC welcomes live WhatsApp or Zoom workshop walkthroughs, in-person plant visits, and buyer-appointed third-party pre-shipment inspections by SGS or BV prior to balance settlement and container loading.
+Management Systems, Patents, Enterprise Credit & Historical Honors
+Scope Notice: ISO 9001:2015 (No. 97624Q0347R0S), ISO 14001:2015 (No. 97624E0348R0S), and ISO 45001:2018 (No. 97624S0349R0S) cover industrial ball mill and crusher production, sales, and related management activities at the manufacturing base (valid through May 14, 2027). These certificates are presented solely as facility management references and do not constitute product certification for KLARVAC oil purification units, which are verified through factory oil-circulation testing, standard electrical documentation, and optional third-party SGS or BV pre-shipment inspection.
+Export Protection, Container Lashing & Shipping Documentation
+Compact and mid-size filter carts and dehydrators ship inside ISPM-15 compliant fumigation-free plywood crates lined with anti-rust and moisture-barrier film. Heavy high-vacuum skids and tandem trailers ship reinforced on steel frames with multi-point lashing inside 20GP or 40HQ containers under FOB, CIF, or DDP terms.
+Commercial Invoice (CI)
+Packing List (PL)
+Bill of Lading / Rail Waybill (BL)
+Certificate of Origin (CO)
+English O&M Manual & Wiring Diagram
+Per-Unit Factory Test Record
+12-Month Core Warranty & Direct OEM Spare Parts Support
+12-Month Core Non-Wear Warranty
+Free replacement of core non-wear structural and mechanical assemblies—including steel chassis, enclosure panels, and vacuum chamber fabrication—for manufacturing or material defects within 12 months of delivery.
+Complimentary Starter Wear Pack
+Every new machine ships with a matched first-set pack of OEM filter elements and critical Viton/NBR seals for smooth commissioning.
+24–48h Remote Engineering Support
+WhatsApp and Zoom live video troubleshooting covering startup checks, vacuum diagnostics, heater interlocks, and PLC parameter guidance.
+Lifetime Factory-Cost Direct Spares
+Direct reorder supply of matched KV-EL elements, seals, and pump spares via DHL / FedEx air express or consolidated container shipment.
+Series 01 (KV-FC / KV-HV) | 1–25 micron pleated fiberglass fine cartridges, stainless suction mesh strainers, lid O-rings, flexible oil hoses | Ships with unit or DHL / FedEx
+Series 02 (KV-CD / KV-VD) | Micro-fiber coalescer cartridges, hydrophobic PTFE separator elements, fine fiberglass filters, sight-glass & mechanical seals | Ships with unit or DHL / FedEx
+Series 03 (KV-TV3000–12000T) | 1–3 micron dielectric fine cartridges, vacuum pump oil & exhaust mist filters, heater gaskets, pressure/vacuum gauges | Ships with unit or container consolidation
+Routine consumables subject to normal operating wear (filter elements, coalescer and separator cartridges, O-rings, seals, flexible hoses, and gauges) are excluded from the 12-month defect warranty and stocked continuously under the KV-EL spares program.
+
+## 2026 Engineering Catalog, Technical Guides & Buyer FAQ
+What power supply voltages can KLARVAC configure for export?
+Standard units are built for 380V / 50 Hz 3-phase power, with custom electrical panels wired to 415V / 50 Hz, 480V / 60 Hz, or regional industrial voltages on order. Compact KV-FC40 carts also support optional single-phase 220V–240V.
+When do I need a double-stage vacuum transformer oil purifier instead of a single-stage unit?
+Single-stage rotary-vane systems handle routine distribution transformers and moderate moisture loads. Double-stage units add a Roots mechanical booster to pull below 50 Pa ultimate vacuum, cutting processing time and targeting <= 5 ppm moisture and >= 70 kV dielectric strength on high-voltage transformers.
+Can I specify European-brand vacuum pumps or PLC controls?
+Yes. KLARVAC offers both standard industrial vacuum pump packages and specified European-brand rotary-vane and Roots booster assemblies, along with optional PLC touchscreens, online moisture sensors, and flowmeters.
+How does KLARVAC verify machine performance before export shipment?
+Every unit completes vacuum-tightness checks, electrical interlock verification, and live oil-circulation trials prior to crating. Recorded test videos and inspection sheets accompany delivery, and buyer-appointed SGS or BV third-party inspections are supported.
+What is covered by the 12-month warranty and how are replacement filter elements supplied?
+Core non-wear structural and mechanical assemblies carry a 12-month free warranty against manufacturing defects. Every unit includes a complimentary starter wear pack, while ongoing fiberglass elements, coalescer/separator cartridges, and seals remain available at factory-cost pricing under the KV-EL program via DHL/FedEx or container shipment.
+Does KLARVAC supply waste-oil distillation refineries or automotive aftermarket filters?
+No. KLARVAC focuses strictly on plug-and-run standalone purification equipment for hydraulic, lubricating, turbine, and insulating transformer oils, plus matched OEM filter elements for KLARVAC machines.
+
+## Single-Stage vs. Double-Stage Vacuum Transformer Oil Purifiers: How to Choose
+Selecting between a single-stage and double-stage high-vacuum transformer oil purifier comes down to three practical variables: transformer voltage class, required residual moisture and gas limits, and outage window length. Both configurations remove free water and fine particles, yet their vacuum curves behave differently once dissolved moisture drops below 15 ppm.
+How Single-Stage Vacuum Works
+A single-stage purifier relies on a rotary-vane vacuum pump to pull working vacuum around -0.08 to -0.095 MPa. This lowers the boiling point of water enough to evaporate free moisture and coarse dissolved gas at safe 55–65 °C oil temperatures. For distribution transformers up to 35 kV, workshop oil transfer, and light preventive drying, single-stage units offer lower capital cost and straightforward pump maintenance.
+What a Double-Stage Roots Booster Adds
+A double-stage system places a Roots mechanical booster pump ahead of the rotary-vane backing pump. Because the Roots stage maintains high pumping speed at low absolute pressure, ultimate vacuum drops below 50 Pa. At that pressure, tightly bound dissolved water and gas flash out of mineral insulating oil rapidly across thin-film packing—supporting target outcomes of <= 5 ppm moisture, <= 0.1% gas content, and >= 70 kV dielectric breakdown voltage under IEC 60422 and ASTM D1816 test methods.
+Matching Site Mobility & Enclosure
+For indoor transformer repair bays or compact distribution sites, open mobile units such as KV-TV3000 keep weight low and access open. For exposed outdoor utility yards in dusty or rainy regions, lockable weatherproof enclosures like KV-TV6000 protect gauges and PLC panels. Regional utilities managing multiple substations typically specify tandem-axle trailers like KV-TV12000T to cut high-volume outage turnaround time.
+Summary Selection Rule
+Choose single-stage for routine distribution oil maintenance and tighter budgets; choose double-stage for >= 110 kV power transformers, vacuum oil filling, heavy moisture recovery, or short scheduled outage windows.
+
+## Coalescing Separation vs. Vacuum Dehydration for Turbine and Hydraulic Oils
+Water enters industrial lubricating and hydraulic reservoirs in three forms: free water settled at the tank bottom, emulsified droplets turning the oil hazy, and dissolved moisture invisible to the eye. Choosing the right dehydration mechanism avoids overspending on heater energy or falling short of dryness targets.
+When Coalescing Separation Wins
+Physical coalescing-separation units such as KV-CD60 pass contaminated oil first through micro-fiber coalescing cartridges that merge microscopic water droplets into heavy drops, then through hydrophobic PTFE-coated separator barriers that block water while passing dry oil. Coalescing strips bulk free and emulsified water rapidly at modest electrical power draw without boiling temperatures—making it efficient for non-detergent turbine oils, light hydraulic oils, and marine lube circuits with good demulsibility.
+Where Thin-Film Vacuum Dehydration Takes Over
+Physical coalescers cannot remove dissolved water below the oil's saturation point, nor can they degas entrained air or handle high-viscosity additive-heavy oils that resist gravity separation. Thin-film vacuum dehydrators like KV-VD60 spread warm oil (typically 50–65 °C) across high-surface-area packing under -0.08 to -0.098 MPa vacuum, vaporizing free, emulsified, and dissolved moisture together while preserving oil-soluble additives.
+Why Large Power Plants Combine Both
+Steam turbines with worn shaft seals can dump sudden slugs of free water into multi-thousand-liter oil sumps. Relying on vacuum evaporation alone consumes excess heater power and slows recovery. Combined skids like KV-VD150 knock down bulk free water in a coalescing pre-stage first, then polish remaining dissolved moisture and fine particles continuously through the vacuum chamber.
+
+## Understanding ISO 4406, IEC 60422, and ASTM D1816 When Sizing an Oil Purifier
+Industrial buyers routinely specify target cleanliness or dielectric numbers in RFQ documents without linking them to tank volume, viscosity, and target turnaround hours. Understanding how the core fluid standards translate into equipment sizing helps avoid undersized carts or unnecessarily large skids.
+ISO 4406 Particulate Cleanliness
+ISO 4406 reports particle counts at 4, 6, and 14 micron as a three-number code (for example 16/14/11). Hydraulic servo valves and turbine bearings demand low fine-particle counts achieved by beta-rated 1–5 micron pleated fiberglass elements running in offline kidney-loop mode (KV-FC40, KV-FC100, or KV-VD60).
+IEC 60422 and ASTM D1816 Dielectric Testing
+For mineral transformer oil, IEC 60422 guides maintenance limits for moisture, dissolved gas, and breakdown voltage, while ASTM D1816 defines standard dielectric breakdown test geometry. Achieving >= 70 kV breakdown requires removing both conducting cellulose fibers via 1–3 micron filtration and dissolved moisture via high-vacuum degassing (KV-TV series). Final test readings always depend on initial oil condition and number of circulation passes.
+Practical Flow-Rate Sizing Rule
+For routine hydraulic kidney-loop filtration, size the cart flow rate to turn over the reservoir volume 1 to 2 times per hour. For transformer outage purification, multiply total transformer oil volume by 3 to 5 passes and divide by your available maintenance window—then verify local power grid voltage (380V / 415V / 480V, 50/60 Hz) and ambient operating conditions before finalizing pump and enclosure options.

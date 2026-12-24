@@ -1,0 +1,939 @@
+{
+  "models": [
+    {
+      "code": "KV-FC40",
+      "name": "Compact Single-Housing Portable Hydraulic Oil Filter Cart",
+      "series": "SERIES 01 · MOBILE HYDRAULIC & LUBE FILTER CARTS",
+      "metric": "40 L/min",
+      "kpis": [
+        [
+          "Flow Range",
+          "32–50 L/min"
+        ],
+        [
+          "Filtration Rating",
+          "1–25 micron"
+        ],
+        [
+          "Duty Type",
+          "Offline Kidney-Loop"
+        ]
+      ],
+      "intro": "Designed for injection molding shops, compact hydraulic power packs, and workshop maintenance teams, KV-FC40 transfers new drum oil and cleans operating reservoirs down to target ISO 4406 cleanliness without shutting down production machinery.",
+      "highlights": [
+        "Compact two-wheel push frame maneuvers cleanly through narrow plant aisles and tight machine bays.",
+        "Top-load spin-out filter housing and differential pressure gauge simplify element changes with minimal spill.",
+        "Positive-displacement gear pump with relief bypass maintains steady flow across standard hydraulic oil viscosities."
+      ],
+      "captions": {
+        "2": "Wall-bracket and compact single-vessel filter module option.",
+        "5": "Inline oil condition sensor port for optional cleanliness monitoring.",
+        "9": "Compact portable filtration unit servicing plant auxiliary cabinets."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-FC40"
+        ],
+        [
+          "Nominal Flow Rate",
+          "40 L/min (32–50 L/min range)"
+        ],
+        [
+          "Filtration Stages",
+          "Single fine stage + suction strainer"
+        ],
+        [
+          "Filtration Rating",
+          "1, 3, 5, 10, or 25 micron pleated fiberglass"
+        ],
+        [
+          "Max Working Pressure",
+          "0.6 MPa (relief bypass protected)"
+        ],
+        [
+          "Oil Viscosity Range",
+          "10–320 cSt"
+        ],
+        [
+          "Power Supply",
+          "380V / 415V / 480V, 3-phase, 50/60 Hz (220V single-phase optional)"
+        ],
+        [
+          "Chassis & Finish",
+          "Two-wheel push cart; RAL 7012 / RAL 6005 industrial coating"
+        ]
+      ],
+      "foot": "Reference specifications for standard export build. Final oil cleanliness depends on initial contamination and circulation passes.",
+      "row": [
+        "KV-FC40",
+        "Single-Housing Mobile Cart",
+        "32–50 L/min",
+        "Hydraulic & light lube oil",
+        "1–25 micron offline kidney-loop filtration"
+      ]
+    },
+    {
+      "code": "KV-FC100",
+      "name": "Dual-Housing Heavy Mobile Hydraulic & Lube Oil Filter Cart",
+      "series": "SERIES 01 · MOBILE HYDRAULIC & LUBE FILTER CARTS",
+      "metric": "100 L/min",
+      "kpis": [
+        [
+          "Flow Range",
+          "60–150 L/min"
+        ],
+        [
+          "Filtration Stages",
+          "Coarse + Fine Dual"
+        ],
+        [
+          "Target Duty",
+          "Steel Mills & Mining"
+        ]
+      ],
+      "intro": "Built for steel rolling mills, heavy presses, and mining quarry lubrication stations, KV-FC100 pairs twin vertical filter vessels in series to capture heavy silt load in the primary chamber while polishing fine wear particles in the secondary chamber.",
+      "highlights": [
+        "Two-stage coarse-plus-fine filtration extends fine fiberglass element service life in dirty industrial sumps.",
+        "Heavy tubular steel frame, pneumatic tires, and integrated drip pan handle rough foundry and workshop floors.",
+        "Independent pressure gauges on each housing show real-time element loading for planned maintenance."
+      ],
+      "captions": {
+        "2": "Twin top-access filter heads with bleed valves and differential indicators.",
+        "4": "Optional stainless duplex housing assembly for corrosive or high-duty lines.",
+        "9": "Heavy dual-housing mobile cart staged on workshop floor for hydraulic flushing."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-FC100"
+        ],
+        [
+          "Nominal Flow Rate",
+          "100 L/min (60–150 L/min range)"
+        ],
+        [
+          "Filtration Stages",
+          "Dual-housing series (coarse + fine)"
+        ],
+        [
+          "Filtration Rating",
+          "Stage 1: 20–40 micron; Stage 2: 1–10 micron fiberglass"
+        ],
+        [
+          "Max Working Pressure",
+          "0.6 MPa"
+        ],
+        [
+          "Oil Viscosity Range",
+          "10–320 cSt"
+        ],
+        [
+          "Power Supply",
+          "380V / 415V / 480V, 3-phase, 50/60 Hz"
+        ],
+        [
+          "Chassis & Finish",
+          "Heavy wheeled cart with drip tray; RAL 7012 / RAL 6005"
+        ]
+      ],
+      "foot": "Reference specifications for standard export build. Optional particulate counter and quick-disconnect hose kits available.",
+      "row": [
+        "KV-FC100",
+        "Dual-Housing Heavy Cart",
+        "60–150 L/min",
+        "Steel mill, press & mining lube",
+        "Coarse-plus-fine two-stage continuous cleaning"
+      ]
+    },
+    {
+      "code": "KV-HV50",
+      "name": "Pre-Heated High-Viscosity Gear & Lube Oil Filter Cart",
+      "series": "SERIES 01 · MOBILE HYDRAULIC & LUBE FILTER CARTS",
+      "metric": "50 L/min",
+      "kpis": [
+        [
+          "Flow Range",
+          "32–60 L/min"
+        ],
+        [
+          "Oil Viscosity",
+          "Up to 680 cSt"
+        ],
+        [
+          "Heating Control",
+          "20–70 °C PID"
+        ]
+      ],
+      "intro": "Standard hydraulic carts stall or trip bypass valves on cold ISO VG 320–680 gear oils. KV-HV50 combines a wide-channel slow-speed gear pump with low-watt-density electric pre-heating to filter heavy gearboxes and mill drives reliably.",
+      "highlights": [
+        "Low-surface-load tubular heaters warm heavy oil gently without localized thermal cracking or additive scorching.",
+        "Oversized suction piping and slow-speed gear pump reduce cavitation during cold-start workshop circulation.",
+        "Dual stainless-steel mesh and pleated media vessels separate metallic wear debris from high-viscosity gear lubricants."
+      ],
+      "captions": {
+        "4": "Heavy-duty positive-displacement gear pump head for viscous lubricants.",
+        "5": "Industrial helical gearbox drive protected by periodic offline lube filtration.",
+        "9": "High-viscosity lube filtration skid operating beside outdoor process piping."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-HV50"
+        ],
+        [
+          "Nominal Flow Rate",
+          "50 L/min (32–60 L/min viscosity dependent)"
+        ],
+        [
+          "Target Viscosity",
+          "150–680 cSt (ISO VG 220–680 gear & lube oils)"
+        ],
+        [
+          "Pre-Heating System",
+          "Low-watt-density interlocked heater, 20–70 °C PID control"
+        ],
+        [
+          "Filtration Rating",
+          "5–25 micron high-collapse fiberglass media"
+        ],
+        [
+          "Max Working Pressure",
+          "0.8 MPa"
+        ],
+        [
+          "Power Supply",
+          "380V / 415V / 480V, 3-phase, 50/60 Hz"
+        ],
+        [
+          "Chassis & Finish",
+          "Heavy caster cart with spill base; RAL 7012 / RAL 6005"
+        ]
+      ],
+      "foot": "Actual circulation rate varies with oil temperature and operating viscosity grade.",
+      "row": [
+        "KV-HV50",
+        "Pre-Heated High-Viscosity Cart",
+        "32–60 L/min",
+        "Heavy gear & high-viscosity oil",
+        "Integrated 20–70 °C PID pre-heating up to 680 cSt"
+      ]
+    },
+    {
+      "code": "KV-CD60",
+      "name": "Coalescing & Separation Oil-Water Dehydration Purifier",
+      "series": "SERIES 02 · COALESCING & VACUUM DEHYDRATION PURIFIERS",
+      "metric": "60 L/min",
+      "kpis": [
+        [
+          "Flow Range",
+          "30–100 L/min"
+        ],
+        [
+          "Separation Mode",
+          "Coalescer + Separator"
+        ],
+        [
+          "Water Removal",
+          "Free & Emulsified"
+        ]
+      ],
+      "intro": "KV-CD60 strips free and emulsified water from turbine oils, light hydraulic oils, and marine lube circuits using physical coalescing and hydrophobic separation—delivering high water-removal speed with lower power draw than thermal vacuum units.",
+      "highlights": [
+        "Micro-fiber coalescing cartridges merge microscopic water droplets into heavy drops that settle into the lower sump.",
+        "Hydrophobic PTFE-coated separator elements block water carryover while allowing dry filtered oil to pass cleanly.",
+        "Sight glass and automatic water drain interface allow continuous unattended dewatering on wet industrial sumps."
+      ],
+      "captions": {
+        "2": "Horizontal high-capacity coalescer vessel configuration on structural skid.",
+        "5": "Multi-element internal coalescer chamber flange and mounting seats.",
+        "7": "Skid-mounted coalescing units operating outdoors on industrial oil transfer lines."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-CD60"
+        ],
+        [
+          "Nominal Flow Rate",
+          "60 L/min (3,600 L/h; 30–100 L/min range)"
+        ],
+        [
+          "Purification Process",
+          "Pre-filtration + coalescing + hydrophobic separation"
+        ],
+        [
+          "Water Removal Target",
+          "Free water <= 100 ppm (demulsifiable oils)"
+        ],
+        [
+          "Filtration Rating",
+          "1–5 micron fine particulate stage"
+        ],
+        [
+          "Operating Temperature",
+          "15–65 °C (optional mild pre-heater for cold climates)"
+        ],
+        [
+          "Power Supply",
+          "380V / 415V / 480V, 3-phase, 50/60 Hz"
+        ],
+        [
+          "Chassis & Finish",
+          "Spill-containment steel skid; RAL 7012 / RAL 6005"
+        ]
+      ],
+      "foot": "Best suited for non-detergent turbine, hydraulic, and light industrial lube oils with good demulsibility.",
+      "row": [
+        "KV-CD60",
+        "Coalescing Dehydrator",
+        "30–100 L/min",
+        "Turbine, hydraulic & light lube",
+        "High free-water separation via coalescer-separator"
+      ]
+    },
+    {
+      "code": "KV-VD60",
+      "name": "Hydraulic & Lube Oil Vacuum Dehydration & Degassing Purifier",
+      "series": "SERIES 02 · COALESCING & VACUUM DEHYDRATION PURIFIERS",
+      "metric": "3,600 L/h",
+      "kpis": [
+        [
+          "Flow Range",
+          "1,800–6,000 L/h"
+        ],
+        [
+          "Working Vacuum",
+          "-0.08 to -0.098 MPa"
+        ],
+        [
+          "Water Target",
+          "Free & Dissolved"
+        ]
+      ],
+      "intro": "When hydraulic, compressor, or gear oils carry dissolved moisture and entrained air that coalescers cannot strip alone, KV-VD60 applies thin-film vacuum evaporation and fine filtration to restore oil dryness below saturation point.",
+      "highlights": [
+        "Packed thin-film vacuum tower maximizes oil surface area for rapid moisture vaporization at moderate 50–65 °C temperatures.",
+        "Interlocked oil pump, heater, float switch, and foam sensor protect oil chemistry during unattended kidney-loop runs.",
+        "Compact wheeled skid footprint connects directly to plant reservoirs or IBC totes for batch oil conditioning."
+      ],
+      "captions": {
+        "3": "Mobile vacuum dehydrator skid with dual viewing ports and side panel.",
+        "5": "Precision hydraulic manifold piping and sealed compression fittings.",
+        "9": "Vacuum purifier staged beside IBC oil totes in industrial plant warehouse."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-VD60"
+        ],
+        [
+          "Nominal Flow Rate",
+          "3,600 L/h (60 L/min; 1,800–6,000 L/h range)"
+        ],
+        [
+          "Purification Process",
+          "Thin-film vacuum dehydration + degassing + fine filtration"
+        ],
+        [
+          "Working Vacuum",
+          "-0.08 to -0.098 MPa"
+        ],
+        [
+          "Heating Control",
+          "20–80 °C PID thermostatic low-watt-density heater"
+        ],
+        [
+          "Filtration Rating",
+          "1–5 micron beta-rated fiberglass elements"
+        ],
+        [
+          "Power Supply",
+          "380V / 415V / 480V, 3-phase, 50/60 Hz"
+        ],
+        [
+          "Chassis & Finish",
+          "Mobile caster skid; RAL 7012 / RAL 6005"
+        ]
+      ],
+      "foot": "Removes free, emulsified, and dissolved water without stripping standard oil-soluble additives.",
+      "row": [
+        "KV-VD60",
+        "Compact Vacuum Dehydrator",
+        "1,800–6,000 L/h",
+        "Hydraulic & compressor oil",
+        "Removes free, emulsified, and dissolved water"
+      ]
+    },
+    {
+      "code": "KV-VD150",
+      "name": "High-Flow Turbine Oil Coalescing & Vacuum Purifier Skid",
+      "series": "SERIES 02 · COALESCING & VACUUM DEHYDRATION PURIFIERS",
+      "metric": "9,000 L/h",
+      "kpis": [
+        [
+          "Flow Range",
+          "6,000–9,000 L/h"
+        ],
+        [
+          "Dual Process",
+          "Coalescing + Vacuum"
+        ],
+        [
+          "Target Duty",
+          "Power Plant Turbines"
+        ]
+      ],
+      "intro": "Engineered for steam turbines, gas turbines, and large captive power plants in sugar mills, palm oil mills, and refineries, KV-VD150 handles heavy steam-seal water ingress by pairing coalescing bulk dewatering with continuous vacuum polishing.",
+      "highlights": [
+        "Dual-stage coalescing pre-separator removes bulk emulsified water before the vacuum chamber, cutting energy load.",
+        "Heavy multi-vessel structural skid integrates condensate cooling, fine filtration, and centralized PLC or relay control.",
+        "Continuous online bypass architecture keeps large turbine oil sumps clear of water, air, and oxidation sludge."
+      ],
+      "captions": {
+        "2": "Multi-vessel stainless tank array and insulated process manifold.",
+        "4": "Compact high-flow pump skid, valves, and heat exchanger assembly.",
+        "7": "High-flow turbine oil vacuum purifier running inside power station bay."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-VD150"
+        ],
+        [
+          "Nominal Flow Rate",
+          "9,000 L/h (150 L/min; 6,000–9,000 L/h range)"
+        ],
+        [
+          "Purification Process",
+          "Coalescing separation + vacuum dehydration + multi-stage fine filtration"
+        ],
+        [
+          "Working Vacuum",
+          "-0.08 to -0.098 MPa"
+        ],
+        [
+          "Treated Oil Target",
+          "Water <= 50–100 ppm; ISO 4406 fine particulate control"
+        ],
+        [
+          "Heating Control",
+          "20–80 °C PID thermostatic heater bank"
+        ],
+        [
+          "Power Supply",
+          "380V / 415V / 480V, 3-phase, 50/60 Hz"
+        ],
+        [
+          "Chassis & Finish",
+          "Heavy structural baseplate skid; RAL 7012 / RAL 6005"
+        ]
+      ],
+      "foot": "Available with stainless steel wetted piping and PLC touchscreen monitoring for continuous power-plant duty.",
+      "row": [
+        "KV-VD150",
+        "High-Flow Turbine Purifier",
+        "6,000–9,000 L/h",
+        "Power plant steam & gas turbines",
+        "Combined coalescing plus vacuum dehydration"
+      ]
+    },
+    {
+      "code": "KV-TV3000",
+      "name": "Open Mobile Single/Double-Stage High-Vacuum Transformer Oil Purifier",
+      "series": "SERIES 03 · HIGH-VACUUM TRANSFORMER OIL PURIFIERS",
+      "metric": "3,000 L/h",
+      "kpis": [
+        [
+          "Working Vacuum",
+          "-0.08 to -0.099 MPa"
+        ],
+        [
+          "Breakdown Target",
+          ">= 70 kV (IEC 60422)"
+        ],
+        [
+          "Moisture Target",
+          "<= 5 ppm (after passes)"
+        ]
+      ],
+      "intro": "Engineered for distribution substations, transformer repair shops, and electrical service contractors, KV-TV3000 performs rapid dehydration, degassing, and fine particulate removal on insulating mineral oil in a compact mobile frame.",
+      "highlights": [
+        "Selectable single-stage or double-stage Roots plus rotary-vane vacuum pumps accelerate dissolved gas and moisture extraction.",
+        "Multi-stage fiberglass fine filtration removes conducting fibers and particles to protect transformer winding insulation.",
+        "Interlocked low-watt-density heaters, infrared foam sensor, and float level control prevent scorching and oil carry-over."
+      ],
+      "captions": {
+        "2": "Vacuum flash chamber, sight glass, and manifold control valves.",
+        "5": "Interlocked electrical control cabinet with HMI screen and safety relays.",
+        "8": "KV-TV3000 coupled to transformer drying chamber during plant service."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-TV3000"
+        ],
+        [
+          "Nominal Flow Rate",
+          "3,000 L/h (50 L/min; 1,800–3,000 L/h range)"
+        ],
+        [
+          "Vacuum System",
+          "Single-stage or double-stage (Roots booster + rotary vane)"
+        ],
+        [
+          "Ultimate Vacuum",
+          "<= 50 Pa (double-stage configuration)"
+        ],
+        [
+          "Filtration Rating",
+          "1–5 micron fine fiberglass elements"
+        ],
+        [
+          "Target Treated Oil",
+          "Moisture <= 5 ppm; Gas <= 0.1%; Dielectric >= 70 kV"
+        ],
+        [
+          "Heating Range",
+          "20–80 °C (PID thermostatic control)"
+        ],
+        [
+          "Power & Finish",
+          "380V / 415V / 480V, 3-phase, 50/60 Hz; Open mobile RAL 7012 / 6005"
+        ]
+      ],
+      "foot": "Final dielectric strength (IEC 60422 / ASTM D1816 reference methods) depends on initial oil condition and circulation passes.",
+      "row": [
+        "KV-TV3000",
+        "Open Mobile High-Vacuum",
+        "1,800–3,000 L/h",
+        "Substation transformer oil",
+        "Single/double-stage degassing to >= 70 kV"
+      ]
+    },
+    {
+      "code": "KV-TV6000",
+      "name": "Weatherproof Enclosed Double-Stage High-Vacuum Transformer Oil Purifier",
+      "series": "SERIES 03 · HIGH-VACUUM TRANSFORMER OIL PURIFIERS",
+      "metric": "6,000 L/h",
+      "kpis": [
+        [
+          "Flow Range",
+          "4,500–6,000 L/h"
+        ],
+        [
+          "Ultimate Vacuum",
+          "<= 50 Pa Double-Stage"
+        ],
+        [
+          "Protection",
+          "Weatherproof Steel Box"
+        ]
+      ],
+      "intro": "Built for outdoor high-voltage substations, solar and wind step-up yards, and dusty hot climates across the Middle East, Africa, and Southeast Asia, KV-TV6000 encloses the complete double-stage vacuum system inside a lockable weatherproof steel housing.",
+      "highlights": [
+        "Lockable side service doors and gull-wing canopy option shield pumps, gauges, and PLC controls from rain and sand.",
+        "Double-stage Roots booster and rotary-vane vacuum train supports transformer vacuum filling and hot-oil circulation.",
+        "Forklift pockets and top crane lifting lugs simplify rapid rigging onto substation pads and flatbed trucks."
+      ],
+      "captions": {
+        "3": "Gull-wing weatherproof canopy lifted open for full component service access.",
+        "4": "Wide swing doors exposing stainless vacuum tank and cartridge housings.",
+        "6": "Utility engineers operating weatherproof unit beside outdoor HV transformer."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-TV6000"
+        ],
+        [
+          "Nominal Flow Rate",
+          "6,000 L/h (100 L/min; 4,500–6,000 L/h range)"
+        ],
+        [
+          "Vacuum System",
+          "Double-stage Roots booster + rotary vane pump"
+        ],
+        [
+          "Ultimate Vacuum",
+          "<= 50 Pa; Working vacuum -0.085 to -0.099 MPa"
+        ],
+        [
+          "Filtration Rating",
+          "1–3 micron precision fiberglass media"
+        ],
+        [
+          "Target Treated Oil",
+          "Moisture <= 5 ppm; Gas <= 0.1%; Dielectric >= 70 kV"
+        ],
+        [
+          "Optional Controls",
+          "PLC touchscreen, online moisture sensor, European vacuum pumps"
+        ],
+        [
+          "Enclosure & Power",
+          "Lockable rainproof skid; 380V / 415V / 480V, 3-phase, 50/60 Hz"
+        ]
+      ],
+      "foot": "Suitable for offline transformer oil treatment, commissioning, and vacuum oil filling up to regional utility standards.",
+      "row": [
+        "KV-TV6000",
+        "Weatherproof Enclosed Unit",
+        "4,500–6,000 L/h",
+        "Outdoor utility substations",
+        "Lockable rainproof enclosure for harsh yards"
+      ]
+    },
+    {
+      "code": "KV-TV12000T",
+      "name": "Tandem-Axle Trailer Double-Stage High-Vacuum Transformer Oil Purifier",
+      "series": "SERIES 03 · HIGH-VACUUM TRANSFORMER OIL PURIFIERS",
+      "metric": "12,000 L/h",
+      "kpis": [
+        [
+          "Flow Range",
+          "6,000–12,000 L/h"
+        ],
+        [
+          "Mobility",
+          "Dual-Axle Tow Trailer"
+        ],
+        [
+          "Vacuum Duty",
+          "<= 50 Pa Double-Stage"
+        ]
+      ],
+      "intro": "Designed for regional power utilities and multi-site transformer maintenance contractors, KV-TV12000T mounts a high-capacity 12,000 L/h double-stage vacuum plant on a road-towable tandem-axle trailer with enclosed weather protection and onboard hose storage.",
+      "highlights": [
+        "Heavy tandem-axle pneumatic-tire chassis with tow bar, spare wheel, and four leveling jacks enables rapid site deployment.",
+        "High-capacity 12,000 L/h throughput cuts outage turnaround time on large power transformers and bulk oil tanks.",
+        "Integrated weatherproof enclosure with rear electrical cabinet and side access doors keeps tools, hoses, and gauges secure."
+      ],
+      "captions": {
+        "2": "Rear electrical PLC panel and pump bay inside tandem-axle trailer body.",
+        "5": "Field technician connecting heavy suction and discharge oil hoses at site.",
+        "9": "Trailer-mounted high-vacuum purifier deployed in substation maintenance bay."
+      },
+      "specs": [
+        [
+          "Model Code",
+          "KV-TV12000T"
+        ],
+        [
+          "Nominal Flow Rate",
+          "12,000 L/h (200 L/min; 6,000–12,000 L/h range)"
+        ],
+        [
+          "Vacuum System",
+          "High-capacity double-stage Roots booster + rotary vane train"
+        ],
+        [
+          "Ultimate Vacuum",
+          "<= 50 Pa; Working vacuum -0.085 to -0.099 MPa"
+        ],
+        [
+          "Filtration Rating",
+          "1–3 micron multi-cartridge fiberglass bank"
+        ],
+        [
+          "Target Treated Oil",
+          "Moisture <= 5 ppm; Gas <= 0.1%; Dielectric >= 70 kV"
+        ],
+        [
+          "Trailer Chassis",
+          "Dual-axle towable trailer, spare tire, drawbar, leveling jacks"
+        ],
+        [
+          "Power & Options",
+          "380V / 415V / 480V, 3-phase, 50/60 Hz; cable/hose reels & PLC"
+        ]
+      ],
+      "foot": "Road-tow specifications, hitch type, and lighting kits can be matched to local yard or highway transfer needs.",
+      "row": [
+        "KV-TV12000T",
+        "Tandem-Axle Trailer Unit",
+        "6,000–12,000 L/h",
+        "Multi-site utility contractors",
+        "Towable dual-axle chassis with enclosed body"
+      ]
+    },
+    {
+      "code": "KV-EL",
+      "name": "Matched Replacement Filter Elements & Seal Maintenance Kits",
+      "series": "OEM SPARES · MATCHED FILTER ELEMENTS & SEAL KITS",
+      "metric": "1–25 µm",
+      "kpis": [
+        [
+          "Media Types",
+          "Fiberglass / Coalescer"
+        ],
+        [
+          "Compatibility",
+          "All KLARVAC Units"
+        ],
+        [
+          "Supply Model",
+          "Direct OEM Spares"
+        ]
+      ],
+      "intro": "Every KLARVAC purifier relies on accurately matched pressure-drop and media ratings to hold ISO 4406 and dielectric targets. KV-EL kits supply exact-fit pleated fiberglass cartridges, coalescer/separator stages, and Viton/NBR seal sets for all Phase 1 machines.",
+      "highlights": [
+        "Multi-layer pleated micro-fiberglass media provides high dirt-holding capacity and stable beta efficiency under pressure.",
+        "Dedicated coalescer and hydrophobic separator cartridges maintain rapid water break performance in Series 02 units.",
+        "Each new KLARVAC machine ships with a complimentary first-set wear pack, backed by lifetime factory-cost reorder supply."
+      ],
+      "captions": {
+        "2": "Deep-pleated micro-fiberglass element with stainless mesh support wrap.",
+        "3": "Precision machined end-cap interface and Viton O-ring sealing groove.",
+        "4": "Matched OEM cartridge sets staged for export machine orders and spares packs."
+      },
+      "specs": [
+        [
+          "Kit Series",
+          "KV-EL (Matched exclusively to KLARVAC machines)"
+        ],
+        [
+          "Fine Filter Elements",
+          "1, 3, 5, 10, 25 micron pleated fiberglass (KV-FC / HV / VD / TV)"
+        ],
+        [
+          "Coalescer Elements",
+          "Micro-fiber emulsion coalescing cartridges (KV-CD / KV-VD150)"
+        ],
+        [
+          "Separator Elements",
+          "Hydrophobic PTFE-mesh water barrier cartridges (KV-CD / KV-VD150)"
+        ],
+        [
+          "Pre-Filter Strainers",
+          "Washable stainless steel wire mesh (80–100 micron)"
+        ],
+        [
+          "Seal Maintenance Packs",
+          "Viton / NBR O-rings, lid gaskets, and sight-glass seals"
+        ],
+        [
+          "Ordering Basis",
+          "Matched by machine serial number or model code"
+        ],
+        [
+          "Dispatch Options",
+          "Packed with machine shipment or air-expressed via DHL / FedEx"
+        ]
+      ],
+      "foot": "KV-EL covers industrial purification elements for KLARVAC systems only; automotive aftermarket filters are not supplied.",
+      "row": [
+        "KV-EL",
+        "Matched Filter Element Kits",
+        "Unit-matched",
+        "All KLARVAC Phase 1 series",
+        "Coalescing, separator, 1–25 micron fiberglass & seals"
+      ]
+    }
+  ],
+  "groups": [
+    "Series 01 · Mobile Hydraulic & Lube Carts",
+    "Series 02 · Coalescing & Vacuum Dehydration",
+    "Series 03 · High-Vacuum Transformer Purifiers",
+    "OEM Spares"
+  ],
+  "matrixTitle": "Phase 1 Oil Purification Matrix (M01–M10)",
+  "matrixIntro": "Compare flow capacity, primary purification mechanism, and target oil duty across all three KLARVAC equipment series and matched OEM filter kits.",
+  "exportInfo": [
+    [
+      "Multi-Voltage Grid",
+      "380V / 415V / 480V, 50/60 Hz"
+    ],
+    [
+      "Vacuum Pump Tier",
+      "Standard industrial or European-brand pumps"
+    ],
+    [
+      "Site Protection",
+      "Open skid, rainproof enclosure, or towable trailer"
+    ],
+    [
+      "Spare Parts Kits",
+      "First-year filter elements and O-ring packs"
+    ]
+  ],
+  "matchTitle": "Matching Equipment & Export Options to Site Conditions",
+  "matchIntro": "Every KLARVAC skid can be configured to match local utility voltage, ambient climate, and service workflow. Use the matrix below to align oil contamination symptoms and site constraints before requesting a quotation.",
+  "symptoms": [
+    [
+      "Solid wear particles & fresh drum oil transfer",
+      "Hydraulic / Industrial Lube",
+      "KV-FC40 / KV-FC100",
+      "1–25 micron offline filtration"
+    ],
+    [
+      "Cold, viscous gearbox or mill drive oil (220–680 cSt)",
+      "Industrial Gear / Heavy Lube",
+      "KV-HV50",
+      "Pre-heated wide-channel filtration"
+    ],
+    [
+      "Heavy free water & cloudy emulsion in turbine sumps",
+      "Turbine / Light Hydraulic",
+      "KV-CD60 / KV-VD150",
+      "Coalescing + separator / vacuum"
+    ],
+    [
+      "Dissolved moisture & entrained air in hydraulic circuits",
+      "Hydraulic / Compressor Oil",
+      "KV-VD60",
+      "Thin-film vacuum dehydration"
+    ],
+    [
+      "Low dielectric breakdown voltage & dissolved gas in transformers",
+      "Insulating Mineral Oil",
+      "KV-TV3000 / TV6000 / TV12000T",
+      "Double-stage <= 50 Pa high vacuum"
+    ]
+  ],
+  "hints": {
+    "8": [
+      "Skip to main content"
+    ],
+    "9": [
+      "KLARVAC home"
+    ],
+    "10": [
+      "Primary navigation"
+    ],
+    "11": [
+      "Breadcrumb"
+    ],
+    "12": [
+      "Home"
+    ],
+    "13": [
+      "Manufacturing sections"
+    ],
+    "14": [
+      "Direct contact shortcuts"
+    ],
+    "15": [
+      "Mobile contact bar"
+    ],
+    "16": [
+      "Open navigation menu"
+    ],
+    "17": [
+      "Close navigation menu"
+    ],
+    "18": [
+      "Footer navigation"
+    ],
+    "22": [
+      "Filter equipment by series"
+    ],
+    "23": [
+      "Showing {count} models"
+    ],
+    "24": [
+      "View Specifications"
+    ],
+    "25": [
+      "Request Quote"
+    ],
+    "26": [
+      "View Series Models"
+    ],
+    "27": [
+      "Technical Specifications"
+    ],
+    "28": [
+      "Engineering Highlights"
+    ],
+    "29": [
+      "Standard Export Configuration Options"
+    ],
+    "30": [
+      "Related KLARVAC Systems & Spares"
+    ],
+    "31": [
+      "Equipment Details & Field Views"
+    ],
+    "32": [
+      "Show image {index} of {total}"
+    ],
+    "33": [
+      "Enlarge equipment view"
+    ],
+    "34": [
+      "Close enlarged view"
+    ],
+    "35": [
+      "Hello KLARVAC, I would like sizing guidance and a quote for industrial oil purification equipment."
+    ],
+    "36": [
+      "Hello KLARVAC, I would like specifications and a quote for {MODEL_CODE}."
+    ],
+    "37": [
+      "Hello KLARVAC, I would like equipment recommendations for {APPLICATION}."
+    ],
+    "38": [
+      "Request Sizing for This Duty"
+    ],
+    "39": [
+      "Back to Engineering Resources"
+    ],
+    "40": [
+      "Read Technical Guide"
+    ],
+    "41": [
+      "Back to Home",
+      "Browse All 10 Models",
+      "Contact Engineering Desk"
+    ],
+    "42": [
+      "The page you requested has moved or does not exist on klarvac.com. Return to the main equipment lineup, download the 2026 catalog, or contact our engineering desk below."
+    ],
+    "46": [
+      "Please enter your name, company and country, a valid work email, and your oil type and flow requirement to prepare the inquiry."
+    ],
+    "47": [
+      "Prepared Engineering Inquiry Summary"
+    ],
+    "48": [
+      "Your inquiry summary is ready below. Because klarvac.com runs on static hosting without a background form server, use the email or WhatsApp dispatch buttons below—or copy the summary directly—to send your sizing request to our engineering desk."
+    ],
+    "49": [
+      "Copy Inquiry Summary"
+    ],
+    "50": [
+      "Inquiry summary copied to clipboard."
+    ],
+    "51": [
+      "Select and copy the prepared inquiry summary above."
+    ],
+    "52": [
+      "Pre-selected from your page view: {SELECTION}"
+    ],
+    "53": [
+      "Not sure yet — Recommend matched series"
+    ],
+    "55": [
+      "Full name"
+    ],
+    "56": [
+      "Company name, country"
+    ],
+    "57": [
+      "name@company.com"
+    ],
+    "58": [
+      "+1 / +44 / +61 ..."
+    ],
+    "59": [
+      "Example: Transformer mineral oil, 6,000 L/h"
+    ],
+    "60": [
+      "380V 50Hz / 415V 50Hz / 480V 60Hz"
+    ],
+    "61": [
+      "Tank volume, target moisture or ISO 4406 code, indoor or outdoor enclosure"
+    ]
+  }
+}

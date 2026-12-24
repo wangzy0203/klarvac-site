@@ -1,0 +1,890 @@
+{
+  "fields": {
+    "14": [
+      "KLARVAC"
+    ],
+    "15": [
+      "Vacuum Oil Purification for Power and Industrial Systems."
+    ],
+    "19": [
+      "Products",
+      "/products/"
+    ],
+    "20": [
+      "Applications",
+      "/applications/"
+    ],
+    "21": [
+      "Manufacturing",
+      "/about/"
+    ],
+    "22": [
+      "Cases",
+      "/cases/"
+    ],
+    "23": [
+      "Resources",
+      "/resources/"
+    ],
+    "24": [
+      "Contact",
+      "/contact/"
+    ],
+    "25": [
+      "2026 Catalog PDF (7.57 MB)",
+      "/downloads/KLARVAC-Catalog-2026-EN-Lite.pdf",
+      "download",
+      "catalogue_download"
+    ],
+    "27": [
+      "WhatsApp",
+      "https://wa.me/8617503996333",
+      "Request Quote",
+      "/contact/"
+    ],
+    "31": [
+      "Mobile Filter Carts",
+      "/products/mobile-filter-carts/",
+      "Coalescing & Vacuum",
+      "/products/coalescing-vacuum-purifiers/",
+      "Transformer Purifiers",
+      "/products/transformer-oil-purifiers/",
+      "OEM Filter Kits",
+      "/products/kv-el/",
+      "Manufacturing",
+      "/about/",
+      "2026 Catalog PDF",
+      "/downloads/KLARVAC-Catalog-2026-EN-Lite.pdf",
+      "Technical Resources",
+      "/resources/",
+      "Privacy Policy",
+      "/privacy/"
+    ],
+    "32": [
+      "klarvac.com",
+      "sales@klarvac.com",
+      "+86 175 0399 6333",
+      "Zhengzhou, Henan, China"
+    ],
+    "33": [
+      "© 2026 KLARVAC. All rights reserved."
+    ],
+    "39": [
+      "/",
+      "KLARVAC | Vacuum Oil Purification & Transformer Purifiers",
+      "Standalone mobile filter carts, coalescing vacuum dehydrators, and double-stage high-vacuum transformer oil purifiers tested before export dispatch."
+    ],
+    "40": [
+      "/products/",
+      "Industrial Oil Purifiers & Filter Carts | KLARVAC",
+      "Explore all 10 KLARVAC Phase 1 oil purification models: mobile hydraulic carts, coalescing vacuum skids, transformer oil purifiers, and OEM filter elements."
+    ],
+    "41": [
+      "/products/mobile-filter-carts/",
+      "Mobile Hydraulic & Lube Oil Filter Carts | KLARVAC",
+      "Portable single-housing, dual-housing, and pre-heated high-viscosity oil filter carts delivering 32–150 L/min offline kidney-loop filtration down to 1 micron."
+    ],
+    "42": [
+      "/products/coalescing-vacuum-purifiers/",
+      "Coalescing & Vacuum Oil Dehydration Purifiers | KLARVAC",
+      "Coalescing oil-water separators and thin-film vacuum dehydrators engineered to remove free, emulsified, and dissolved water from turbine and hydraulic oils."
+    ],
+    "43": [
+      "/products/transformer-oil-purifiers/",
+      "High-Vacuum Transformer Oil Purifiers | KLARVAC",
+      "Open mobile, rainproof enclosed, and tandem-axle trailer double-stage vacuum transformer oil purifiers targeting under 50 Pa vacuum and >= 70 kV breakdown."
+    ],
+    "44": [
+      "/products/kv-fc40/",
+      "KV-FC40 Compact Hydraulic Oil Filter Cart | KLARVAC",
+      "Portable single-housing hydraulic filter cart rated 32–50 L/min with 1–25 micron fiberglass filtration for workshops, injection molders, and hydraulic packs."
+    ],
+    "45": [
+      "/products/kv-fc100/",
+      "KV-FC100 Dual-Housing Mobile Oil Filter Cart | KLARVAC",
+      "Heavy-duty 60–150 L/min dual-stage coarse and fine mobile oil filtration cart built for steel rolling mills, presses, and quarry lubrication stations."
+    ],
+    "46": [
+      "/products/kv-hv50/",
+      "KV-HV50 High-Viscosity Gear Oil Filter Cart | KLARVAC",
+      "Pre-heated mobile filter cart with wide-channel gear pump and 20–70 C PID heating for filtering viscous ISO VG 220–680 industrial gear and lube oils."
+    ],
+    "47": [
+      "/products/kv-cd60/",
+      "KV-CD60 Coalescing Oil-Water Separator | KLARVAC",
+      "Skid-mounted 30–100 L/min coalescing and hydrophobic separator purifier for rapid free and emulsified water removal from turbine and hydraulic oils."
+    ],
+    "48": [
+      "/products/kv-vd60/",
+      "KV-VD60 Vacuum Dehydration Oil Purifier | KLARVAC",
+      "Compact mobile thin-film vacuum dehydrator rated 1,800–6,000 L/h removing dissolved moisture, entrained air, and fine wear particles from hydraulic oils."
+    ],
+    "49": [
+      "/products/kv-vd150/",
+      "KV-VD150 High-Flow Turbine Oil Purifier | KLARVAC",
+      "Combined coalescing and vacuum dehydration skid rated 6,000–9,000 L/h for continuous online purification of steam and gas turbine oil reservoirs."
+    ],
+    "50": [
+      "/products/kv-tv3000/",
+      "KV-TV3000 Open High-Vacuum Transformer Purifier | KLARVAC",
+      "Open mobile single/double-stage vacuum transformer oil purifier rated 1,800–3,000 L/h targeting <= 5 ppm moisture and >= 70 kV dielectric strength."
+    ],
+    "51": [
+      "/products/kv-tv6000/",
+      "KV-TV6000 Weatherproof Transformer Oil Purifier | KLARVAC",
+      "Lockable rainproof steel-enclosure double-stage vacuum transformer oil purifier rated 4,500–6,000 L/h for outdoor utility substations and harsh yards."
+    ],
+    "52": [
+      "/products/kv-tv12000t/",
+      "KV-TV12000T Trailer Transformer Oil Purifier | KLARVAC",
+      "Road-towable tandem-axle trailer double-stage vacuum transformer oil purifier rated 6,000–12,000 L/h for regional power utilities and grid contractors."
+    ],
+    "53": [
+      "/products/kv-el/",
+      "KV-EL Matched OEM Filter Elements & Seals | KLARVAC",
+      "Direct OEM 1–25 micron pleated fiberglass elements, coalescer and separator cartridges, and Viton/NBR seal kits engineered for KLARVAC oil purifiers."
+    ],
+    "54": [
+      "/applications/",
+      "Oil Purification Industry Applications | KLARVAC",
+      "Match oil contamination issues across power substations, steam turbines, steel mills, and plant hydraulics to the right KLARVAC standalone purifier series."
+    ],
+    "55": [
+      "/about/",
+      "Manufacturing, Testing & Quality Since 1973 | KLARVAC",
+      "Explore KLARVAC manufacturing heritage since 1973, three campuses across 100,000 m2, six fabrication stages, oil-run testing, credentials, and 12-month warranty."
+    ],
+    "56": [
+      "/cases/",
+      "Substation & Industrial Field Applications | KLARVAC",
+      "Inspect real-world substation, power plant turbine hall, transformer drying, and workshop hydraulic deployments of KLARVAC mobile and skid oil purifiers."
+    ],
+    "57": [
+      "/resources/",
+      "2026 Catalog, Engineering Guides & FAQ | KLARVAC",
+      "Download the 20-page KLARVAC 2026 English Engineering Catalog PDF and read practical guides on vacuum degassing, coalescing, ISO 4406, and IEC 60422."
+    ],
+    "58": [
+      "/resources/single-vs-double-stage-vacuum-transformer-oil-purifier/",
+      "Single vs. Double-Stage Vacuum Oil Purifiers | KLARVAC",
+      "Compare single-stage rotary-vane and double-stage Roots booster transformer oil purifiers across ultimate vacuum, moisture targets, voltage class, and cost."
+    ],
+    "59": [
+      "/resources/coalescing-vs-vacuum-dehydration-turbine-hydraulic-oil/",
+      "Coalescing vs. Vacuum Oil Dehydration Guide | KLARVAC",
+      "Learn when to specify physical coalescing separation, thin-film vacuum dehydration, or combined skids for free, emulsified, and dissolved water removal."
+    ],
+    "60": [
+      "/resources/iso-4406-iec-60422-oil-cleanliness-sizing-guide/",
+      "ISO 4406, IEC 60422 & ASTM D1816 Sizing Guide | KLARVAC",
+      "Practical buyer guide to interpreting ISO 4406 particle codes, IEC 60422 dielectric targets, and flow-rate sizing before ordering an industrial oil purifier."
+    ],
+    "61": [
+      "/contact/",
+      "Request a Quote & Engineering Sizing | KLARVAC",
+      "Contact the KLARVAC engineering desk via WhatsApp or email with oil grade, flow rate, and site voltage for a tailored purifier quote within 24–48 hours."
+    ],
+    "62": [
+      "/privacy/",
+      "Privacy Policy | KLARVAC",
+      "How KLARVAC handles inquiry details, Google Analytics 4, and Microsoft Clarity telemetry on klarvac.com."
+    ],
+    "63": [
+      "/404.html",
+      "Page Not Found | KLARVAC",
+      "The requested page could not be found on klarvac.com. Return to KLARVAC oil purification products, applications, or engineering contact."
+    ],
+    "70": [
+      "High-Vacuum Dielectric Oil Recovery"
+    ],
+    "71": [
+      "Mobile and trailer-mounted purification skids engineered for substations, turbines, and hydraulics."
+    ],
+    "72": [
+      "View Equipment Lineup",
+      "/products/"
+    ],
+    "73": [
+      "Download 2026 Catalog (7.57 MB)",
+      "/downloads/KLARVAC-Catalog-2026-EN-Lite.pdf"
+    ],
+    "74": [
+      "kv-tv3000-1"
+    ],
+    "77": [
+      "Built for Continuous Plant & Utility Service"
+    ],
+    "78": [
+      "KLARVAC manufactures factory-piped standalone skids ready for direct site power and hose hookup across three equipment lines and matched OEM spares."
+    ],
+    "80": [
+      "Mobile Hydraulic & Lube Carts",
+      "KV-FC40 · KV-FC100 · KV-HV50",
+      "Compact single-housing, dual-housing, and pre-heated high-viscosity carts delivering 32–150 L/min offline filtration.",
+      "/products/mobile-filter-carts/"
+    ],
+    "81": [
+      "Coalescing & Vacuum Dehydrators",
+      "KV-CD60 · KV-VD60 · KV-VD150",
+      "Physical coalescers and thin-film vacuum skids rated 1,800–9,000 L/h for turbine, hydraulic, and compressor oil dewatering.",
+      "/products/coalescing-vacuum-purifiers/"
+    ],
+    "82": [
+      "High-Vacuum Transformer Purifiers",
+      "KV-TV3000 · KV-TV6000 · KV-TV12000T",
+      "Open, rainproof enclosed, and tandem-trailer double-stage vacuum plants targeting <= 50 Pa vacuum and >= 70 kV breakdown.",
+      "/products/transformer-oil-purifiers/"
+    ],
+    "83": [
+      "Matched OEM Filter Elements",
+      "KV-EL Kits",
+      "Exact-fit 1–25 micron pleated fiberglass cartridges, coalescer/separator elements, and Viton seal kits for KLARVAC systems.",
+      "/products/kv-el/"
+    ],
+    "86": [
+      "MANUFACTURING FOUNDATION"
+    ],
+    "87": [
+      "Industrial Machinery Fabrication Backed Since 1973"
+    ],
+    "88": [
+      "Backed by a heavy industrial manufacturing base established in 1973 across three campuses totaling 100,000 m² (150 mu), KLARVAC builds and tests every skid before export crating. Units complete dry-run vacuum checks and live oil-circulation trials prior to shipment, with live WhatsApp/Zoom audits and third-party SGS or BV inspection supported."
+    ],
+    "89": [
+      "1973",
+      "Manufacturing Base Founded",
+      "3 Campuses",
+      "100,000 m² / 150 mu",
+      "400+",
+      "Engineering & Production Staff",
+      "50+",
+      "Patented Technologies"
+    ],
+    "91": [
+      "fac-077",
+      "Industrial manufacturing campus layout supporting fabrication and export crating."
+    ],
+    "92": [
+      "bay-102044",
+      "Heavy steel fabrication bay and overhead bridge crane aisle."
+    ],
+    "93": [
+      "bay-102041",
+      "Gantry plate cutting and structural skid staging zone."
+    ],
+    "94": [
+      "kv-tv3000-5",
+      "Destination-voltage electrical control panel wiring and interlock assembly."
+    ],
+    "96": [
+      "Recorded FAT Video",
+      "Vacuum pull-down and live oil-circulation test video archived per unit prior to dispatch."
+    ],
+    "97": [
+      "12-Month Core Warranty",
+      "Free replacement on core non-wear structural assemblies plus complimentary first-set wear pack."
+    ],
+    "98": [
+      "24–48h Remote Support",
+      "Direct engineering troubleshooting via WhatsApp and Zoom plus lifetime factory-cost spares."
+    ],
+    "99": [
+      "Explore Manufacturing & Quality",
+      "/about/"
+    ],
+    "102": [
+      "Field Duty Across Substations, Turbines & Plant Hydraulics"
+    ],
+    "104": [
+      "Outdoor Substation Transformer Service",
+      "kv-tv6000-8",
+      "Weatherproof KV-TV6000 operating beside an outdoor power transformer."
+    ],
+    "105": [
+      "Multi-Site Utility Trailer Deployment",
+      "kv-tv12000t-6",
+      "Tandem-axle KV-TV12000T handling 12,000 L/h dielectric oil recovery."
+    ],
+    "106": [
+      "Power Plant Turbine Hall Dehydration",
+      "kv-vd150-6",
+      "Continuous bypass dewatering on steam turbine lubrication reservoirs."
+    ],
+    "107": [
+      "Workshop Hydraulic & IBC Conditioning",
+      "kv-vd60-6",
+      "Mobile vacuum dehydration connected directly to plant oil totes."
+    ],
+    "108": [
+      "View Field Applications & Cases",
+      "/cases/"
+    ],
+    "111": [
+      "2026 Engineering Catalog (20 Pages · 7.57 MB PDF)"
+    ],
+    "112": [
+      "Download the complete Phase 1 lineup matrix, reference specifications, export voltage options, and warranty terms in one vector PDF ready for WhatsApp or email sharing."
+    ],
+    "113": [
+      "Download 2026 Catalog PDF",
+      "/downloads/KLARVAC-Catalog-2026-EN-Lite.pdf",
+      "Request Engineering Sizing"
+    ],
+    "120": [
+      "Phase 1 Standalone Oil Purification Systems"
+    ],
+    "121": [
+      "Ten modular models spanning portable hydraulic filter carts, coalescing and vacuum dehydrators, double-stage high-vacuum transformer plants, and matched OEM filter element kits. Every unit is configured to local grid voltage (380V / 415V / 480V, 50/60 Hz) and factory tested prior to dispatch."
+    ],
+    "122": [
+      "All Systems (10)",
+      "Series 01 · Mobile Carts (3)",
+      "Series 02 · Coalescing & Vacuum (3)",
+      "Series 03 · Transformer High-Vacuum (3)",
+      "OEM Spares (1)"
+    ],
+    "124": [
+      "/products/mobile-filter-carts/",
+      "Mobile Hydraulic & Lube Oil Filter Carts (Series 01)",
+      "Offline kidney-loop filtration carts built to control solid wear particles in hydraulic reservoirs, injection molders, steel rolling mills, and high-viscosity gear drives without interrupting production.",
+      "KV-FC40",
+      "KV-FC100",
+      "KV-HV50"
+    ],
+    "125": [
+      "/products/coalescing-vacuum-purifiers/",
+      "Coalescing & Vacuum Oil Dehydration Purifiers (Series 02)",
+      "Continuous dewatering and degassing skids engineered to remove free water, stubborn emulsions, dissolved moisture, and entrained air from turbine, compressor, and industrial hydraulic oils.",
+      "KV-CD60",
+      "KV-VD60",
+      "KV-VD150"
+    ],
+    "126": [
+      "/products/transformer-oil-purifiers/",
+      "High-Vacuum Transformer Oil Purifiers (Series 03)",
+      "Single-stage and double-stage Roots plus rotary-vane vacuum plants engineered to restore mineral insulating oil below 5 ppm moisture and above 70 kV dielectric strength across indoor bays and outdoor substations.",
+      "KV-TV3000",
+      "KV-TV6000",
+      "KV-TV12000T"
+    ],
+    "132": [
+      "WhatsApp This Model"
+    ],
+    "133": [
+      "Request Quote for <MODEL_CODE>"
+    ],
+    "134": [
+      "Download 2026 Catalog PDF"
+    ],
+    "135": [
+      "Multi-Voltage 380V/415V/480V 50/60 Hz",
+      "Domestic or European Vacuum Pump Option",
+      "PLC Touchscreen & Online Moisture Sensor Option",
+      "Matched KV-EL Starter Spares Pack"
+    ],
+    "141": [
+      "Matching Oil Purification Systems to Industrial Duty"
+    ],
+    "142": [
+      "Water ingress, dissolved gas, and fine wear particles degrade industrial oils differently across power grids, turbines, and hydraulic systems. Match your operating duty below to select the right purification mechanism."
+    ],
+    "144": [
+      "KV-TV3000",
+      "KV-TV6000",
+      "KV-TV12000T",
+      "Dehydration, degassing, hot-oil circulation, and vacuum filling for distribution and transmission transformers. Double-stage Roots and rotary-vane systems pull under 50 Pa ultimate vacuum to target <= 5 ppm moisture and >= 70 kV dielectric breakdown strength against IEC 60422 and ASTM D1816 test benchmarks."
+    ],
+    "145": [
+      "KV-CD60",
+      "KV-VD150",
+      "Steam gland leaks introduce free and emulsified water into turbine lubrication sumps, accelerating bearing wear and varnish formation. Coalescing pre-separation paired with continuous vacuum dehydration strips bulk water without overheating turbine oil additives."
+    ],
+    "146": [
+      "KV-FC40",
+      "KV-FC100",
+      "KV-VD60",
+      "Offline kidney-loop filtration captures abrasive wear silt down to 1–5 micron while vacuum dehydration removes dissolved moisture and entrained air from rolling mills, heavy presses, and injection molding reservoirs."
+    ],
+    "147": [
+      "KV-HV50",
+      "KV-VD60",
+      "KV-EL",
+      "Pre-heated wide-channel filtration safely conditions ISO VG 220–680 industrial gear lubricants and filters new bulk oil from IBC totes prior to equipment filling."
+    ],
+    "154": [
+      "Manufacturing Heritage, Quality Control & Global Export Support"
+    ],
+    "155": [
+      "KLARVAC combines five decades of industrial machinery fabrication infrastructure with dedicated standalone oil purification assembly, oil-circulation verification, and transparent global after-sales support."
+    ],
+    "157": [
+      "Heritage & Scale",
+      "#heritage",
+      "Manufacturing Workshops",
+      "#manufacturing",
+      "4-Stage QC & FAT",
+      "#qc",
+      "Credentials & Patents",
+      "#credentials",
+      "Packing & Logistics",
+      "#logistics",
+      "Warranty & Spares",
+      "#service"
+    ],
+    "160": [
+      "Industrial Manufacturing Foundation Since 1973"
+    ],
+    "161": [
+      "Our manufacturing base was established in 1973 in Xingyang, Zhengzhou, Henan, China. Today, over 400 engineering, fabrication, and quality staff operate across three dedicated campuses covering 100,000 m² (150 mu). KLARVAC draws on this heavy-machinery fabrication base to build standalone oil purification skids engineered for continuous field reliability across more than 50 export markets."
+    ],
+    "162": [
+      "1973",
+      "Manufacturing Base Founded",
+      "3 Campuses",
+      "100,000 m² / 150 mu",
+      "400+",
+      "Engineering & Production Staff",
+      "50+",
+      "Patented Technologies",
+      "50+",
+      "Export Countries & Regions"
+    ],
+    "164": [
+      "fac-077",
+      "Industrial campus layout supporting structural fabrication, assembly, testing, and export crating."
+    ],
+    "165": [
+      "fac-079",
+      "Multi-bay workshop footprint across our manufacturing infrastructure."
+    ],
+    "167": [
+      "1973",
+      "Industrial machinery manufacturing base founded in Xingyang, Zhengzhou, Henan, China."
+    ],
+    "168": [
+      "1987–1994",
+      "Recognized across consecutive municipal evaluations for contract integrity, industrial efficiency, and trusted product quality."
+    ],
+    "169": [
+      "Dec 1999",
+      "Awarded quality management compliance recognition alongside municipal trusted-quality honors."
+    ],
+    "170": [
+      "2016–2024",
+      "Expanded intellectual property portfolio across 50+ patented technologies and renewed ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018 facility management certifications."
+    ],
+    "171": [
+      "2025–2026",
+      "Awarded AAA enterprise credit certifications (valid through October 2028) and launched KLARVAC Phase 1 standalone oil purification systems for global utility and industrial markets."
+    ],
+    "174": [
+      "Six Core Fabrication & Assembly Stages"
+    ],
+    "175": [
+      "Every KLARVAC purifier moves through steel blanking, skid welding, precision machining, manifold integration, RAL industrial coating, and live electrical-fluid verification. Own workshop photography and neutral process reference visuals are clearly labeled below."
+    ],
+    "177": [
+      "Plate Blanking & Forming",
+      "CNC cutting and hydraulic press-brake forming produce accurate steel skids, weatherproof enclosures, drip pans, and mounting brackets."
+    ],
+    "178": [
+      "Structural Skid & Vessel Welding",
+      "Full-seam structural welding builds rigid mobile frames, tandem-axle subframes, and vacuum separation chambers engineered for rigging and field transport."
+    ],
+    "179": [
+      "CNC Precision Machining",
+      "Precision turning and boring maintain concentricity across filter vessel flanges, pump base mounts, sight-glass ports, and manifold blocks."
+    ],
+    "180": [
+      "Vacuum Chamber & Electrical Assembly",
+      "Dedicated mechanical and electrical bays integrate Roots boosters, rotary-vane pumps, low-watt-density heaters, instrumentation, and destination-voltage control cabinets."
+    ],
+    "181": [
+      "Surface Preparation & RAL Industrial Coating",
+      "Descaled steel surfaces receive matte industrial coating in KLARVAC RAL 7012 slate grey and RAL 6005 substation forest green with RAL 1016 safety accents."
+    ],
+    "182": [
+      "Final Assembly & Live Test Bay",
+      "Completed skids undergo dry vacuum checks, electrical safety interlock testing, and oil-circulation runs before export crating."
+    ],
+    "184": [
+      "bay-102044",
+      "Own Workshop Bay · Heavy plate fabrication aisle and overhead bridge cranes",
+      "bay-102041",
+      "Own Workshop Bay · Gantry steel cutting table and plate staging",
+      "bay-102039",
+      "Own Workshop Bay · Rolled steel rings and structural assembly bay"
+    ],
+    "185": [
+      "fac-016",
+      "Process Reference · CNC laser plate blanking",
+      "fac-015",
+      "Process Reference · Hydraulic press-brake sheet forming",
+      "fac-020",
+      "Process Reference · Automated structural frame welding",
+      "fac-014",
+      "Process Reference · CNC machining center flange processing",
+      "fac-008",
+      "Process Reference · Industrial powder coating conveyor line"
+    ],
+    "186": [
+      "kv-vd150-2",
+      "KLARVAC Skid Assembly · Multi-vessel stainless manifold and structural baseplate",
+      "kv-tv3000-5",
+      "KLARVAC Electrical Integration · Destination-voltage HMI and safety relay cabinet",
+      "kv-tv3000-8",
+      "KLARVAC Vacuum Duty · High-vacuum transformer unit coupled to plant drying vessel"
+    ],
+    "189": [
+      "Four-Stage Quality Control & Transparent Factory Inspection"
+    ],
+    "190": [
+      "Before any skid leaves our floor, KLARVAC verifies mechanical tightness, destination electrical wiring, safety interlocks, and live running performance—sharing four milestone visual updates directly with the buyer."
+    ],
+    "192": [
+      "QC-01 · Incoming Materials & Voltage Specification",
+      "Structural steel plate thickness, welded vessel components, motors, vacuum pumps, and electrical switchgear are verified against the buyer's exact destination power grid (380V / 415V / 480V, 50/60 Hz)."
+    ],
+    "193": [
+      "QC-02 · Weld Tightness & Dimensional Alignment",
+      "Vacuum chambers, filter housings, flange faces, and piping manifolds are checked for weld continuity, seal integrity, and mechanical alignment prior to surface coating."
+    ],
+    "194": [
+      "QC-03 · Industrial Coating & Safety Interlock Check",
+      "Coated skids are inspected for finish uniformity and RAL color consistency, followed by electrical tests on phase protection, heater-pump interlocks, float level cutoff, foam sensors, and emergency stop circuits."
+    ],
+    "195": [
+      "QC-04 · Per-Unit Dry-Run & Live Oil-Circulation Trial",
+      "Each finished machine completes vacuum pull-down stability checks and oil-circulation testing with an individual inspection checklist and recorded test video archived per serial number."
+    ],
+    "197": [
+      "1. Blanking & Skid Welding Photos",
+      "2. Piping & Cabinet Assembly Photos",
+      "3. Coating & Nameplate Completion",
+      "4. Recorded Oil-Run FAT Video"
+    ],
+    "198": [
+      "KLARVAC welcomes live WhatsApp or Zoom workshop walkthroughs, in-person plant visits, and buyer-appointed third-party pre-shipment inspections by SGS or BV prior to balance settlement and container loading."
+    ],
+    "201": [
+      "Management Systems, Patents, Enterprise Credit & Historical Honors"
+    ],
+    "204": [
+      "Scope Notice: ISO 9001:2015 (No. 97624Q0347R0S), ISO 14001:2015 (No. 97624E0348R0S), and ISO 45001:2018 (No. 97624S0349R0S) cover industrial ball mill and crusher production, sales, and related management activities at the manufacturing base (valid through May 14, 2027). These certificates are presented solely as facility management references and do not constitute product certification for KLARVAC oil purification units, which are verified through factory oil-circulation testing, standard electrical documentation, and optional third-party SGS or BV pre-shipment inspection."
+    ],
+    "206": [
+      "Six representative archived certificates shown from the manufacturing base's 50+ patented technologies portfolio (12 originals currently archived digitally; remaining records maintained internally)."
+    ],
+    "208": [
+      "Independent enterprise credit evaluations (valid October 31, 2025 – October 30, 2028) covering contract integrity, quality commitment, and supplier reliability—shown as corporate credit references, not product certifications."
+    ],
+    "210": [
+      "Historical municipal and industrial recognition plaques dating from 1987 to 1999 documenting long-term manufacturing continuity."
+    ],
+    "213": [
+      "Export Protection, Container Lashing & Shipping Documentation"
+    ],
+    "214": [
+      "Compact and mid-size filter carts and dehydrators ship inside ISPM-15 compliant fumigation-free plywood crates lined with anti-rust and moisture-barrier film. Heavy high-vacuum skids and tandem trailers ship reinforced on steel frames with multi-point lashing inside 20GP or 40HQ containers under FOB, CIF, or DDP terms."
+    ],
+    "215": [
+      "Commercial Invoice (CI)",
+      "Packing List (PL)",
+      "Bill of Lading / Rail Waybill (BL)",
+      "Certificate of Origin (CO)",
+      "English O&M Manual & Wiring Diagram",
+      "Per-Unit Factory Test Record"
+    ],
+    "216": [
+      "Export Packing Standard Reference",
+      "fac-069",
+      "Moisture-barrier wrapping and plywood export crate preparation",
+      "fac-070",
+      "ISPM-15 compliant fumigation-free export plywood crate",
+      "fac-072",
+      "Secured crate bracing inside standard ocean shipping container"
+    ],
+    "219": [
+      "12-Month Core Warranty & Direct OEM Spare Parts Support"
+    ],
+    "221": [
+      "12-Month Core Non-Wear Warranty",
+      "Free replacement of core non-wear structural and mechanical assemblies—including steel chassis, enclosure panels, and vacuum chamber fabrication—for manufacturing or material defects within 12 months of delivery."
+    ],
+    "222": [
+      "Complimentary Starter Wear Pack",
+      "Every new machine ships with a matched first-set pack of OEM filter elements and critical Viton/NBR seals for smooth commissioning."
+    ],
+    "223": [
+      "24–48h Remote Engineering Support",
+      "WhatsApp and Zoom live video troubleshooting covering startup checks, vacuum diagnostics, heater interlocks, and PLC parameter guidance."
+    ],
+    "224": [
+      "Lifetime Factory-Cost Direct Spares",
+      "Direct reorder supply of matched KV-EL elements, seals, and pump spares via DHL / FedEx air express or consolidated container shipment."
+    ],
+    "226": [
+      "Series 01 (KV-FC / KV-HV)",
+      "1–25 micron pleated fiberglass fine cartridges, stainless suction mesh strainers, lid O-rings, flexible oil hoses",
+      "Ships with unit or DHL / FedEx"
+    ],
+    "227": [
+      "Series 02 (KV-CD / KV-VD)",
+      "Micro-fiber coalescer cartridges, hydrophobic PTFE separator elements, fine fiberglass filters, sight-glass & mechanical seals",
+      "Ships with unit or DHL / FedEx"
+    ],
+    "228": [
+      "Series 03 (KV-TV3000–12000T)",
+      "1–3 micron dielectric fine cartridges, vacuum pump oil & exhaust mist filters, heater gaskets, pressure/vacuum gauges",
+      "Ships with unit or container consolidation"
+    ],
+    "229": [
+      "Routine consumables subject to normal operating wear (filter elements, coalescer and separator cartridges, O-rings, seals, flexible hoses, and gauges) are excluded from the 12-month defect warranty and stocked continuously under the KV-EL spares program."
+    ],
+    "235": [
+      "Substation, Power Plant & Industrial Field Deployments"
+    ],
+    "236": [
+      "KLARVAC standalone units operate across outdoor utility substations, power station turbine halls, transformer plants, and heavy industrial hydraulic loops. All scenes below show actual equipment duties matched to our Phase 1 lineup."
+    ],
+    "238": [
+      "Outdoor Substation Enclosed Filtration",
+      "kv-tv6000-8",
+      "KV-TV6000",
+      "Weatherproof double-stage high-vacuum unit running beside an outdoor power transformer to maintain dielectric breakdown strength."
+    ],
+    "239": [
+      "Multi-Site Utility Trailer Service",
+      "kv-tv12000t-6",
+      "KV-TV12000T",
+      "Tandem-axle trailer unit deployed inside a regional substation bay for 12,000 L/h bulk transformer oil conditioning."
+    ],
+    "240": [
+      "Transformer Plant Vacuum Drying Hookup",
+      "kv-tv3000-8",
+      "KV-TV3000",
+      "Open mobile high-vacuum purifier coupled to a factory transformer drying chamber for pre-fill degassing and moisture extraction."
+    ],
+    "241": [
+      "Indoor Substation Hot-Oil Circulation",
+      "kv-tv3000-6",
+      "KV-TV3000",
+      "Compact wheeled frame maneuvering inside a confined indoor transformer bay for scheduled offline dielectric oil recovery."
+    ],
+    "242": [
+      "Power Station Turbine Hall Dewatering",
+      "kv-vd150-6",
+      "KV-VD150",
+      "High-flow coalescing and vacuum skid running continuous bypass purification on a steam turbine lubrication oil reservoir."
+    ],
+    "243": [
+      "Plant Bulk Oil & IBC Tote Dehydration",
+      "kv-vd60-6",
+      "KV-VD60",
+      "Mobile thin-film vacuum dehydrator connected directly to IBC oil totes to strip dissolved moisture before machine fill."
+    ],
+    "244": [
+      "Outdoor Industrial Oil Transfer Coalescing",
+      "kv-cd60-7",
+      "KV-CD60",
+      "Skid-mounted coalescing separation units breaking free and emulsified water during bulk outdoor oil transfer."
+    ],
+    "245": [
+      "Workshop Hydraulic Reservoir Kidney-Loop",
+      "kv-fc100-8",
+      "KV-FC100",
+      "Dual-housing heavy mobile cart performing coarse-plus-fine offline particulate filtration on an operating hydraulic power pack."
+    ],
+    "252": [
+      "2026 Engineering Catalog, Technical Guides & Buyer FAQ"
+    ],
+    "253": [
+      "KLARVAC 2026 Engineering Catalog (A4 · 20 Pages · 7.57 MB Vector PDF)",
+      "Complete Phase 1 model lineup, technical specifications, export configuration options, and warranty terms ready for offline sharing.",
+      "Download Catalog PDF",
+      "/downloads/KLARVAC-Catalog-2026-EN-Lite.pdf"
+    ],
+    "256": [
+      "What power supply voltages can KLARVAC configure for export?",
+      "Standard units are built for 380V / 50 Hz 3-phase power, with custom electrical panels wired to 415V / 50 Hz, 480V / 60 Hz, or regional industrial voltages on order. Compact KV-FC40 carts also support optional single-phase 220V–240V."
+    ],
+    "257": [
+      "When do I need a double-stage vacuum transformer oil purifier instead of a single-stage unit?",
+      "Single-stage rotary-vane systems handle routine distribution transformers and moderate moisture loads. Double-stage units add a Roots mechanical booster to pull below 50 Pa ultimate vacuum, cutting processing time and targeting <= 5 ppm moisture and >= 70 kV dielectric strength on high-voltage transformers."
+    ],
+    "258": [
+      "Can I specify European-brand vacuum pumps or PLC controls?",
+      "Yes. KLARVAC offers both standard industrial vacuum pump packages and specified European-brand rotary-vane and Roots booster assemblies, along with optional PLC touchscreens, online moisture sensors, and flowmeters."
+    ],
+    "259": [
+      "How does KLARVAC verify machine performance before export shipment?",
+      "Every unit completes vacuum-tightness checks, electrical interlock verification, and live oil-circulation trials prior to crating. Recorded test videos and inspection sheets accompany delivery, and buyer-appointed SGS or BV third-party inspections are supported."
+    ],
+    "260": [
+      "What is covered by the 12-month warranty and how are replacement filter elements supplied?",
+      "Core non-wear structural and mechanical assemblies carry a 12-month free warranty against manufacturing defects. Every unit includes a complimentary starter wear pack, while ongoing fiberglass elements, coalescer/separator cartridges, and seals remain available at factory-cost pricing under the KV-EL program via DHL/FedEx or container shipment."
+    ],
+    "261": [
+      "Does KLARVAC supply waste-oil distillation refineries or automotive aftermarket filters?",
+      "No. KLARVAC focuses strictly on plug-and-run standalone purification equipment for hydraulic, lubricating, turbine, and insulating transformer oils, plus matched OEM filter elements for KLARVAC machines."
+    ],
+    "263": [
+      "/resources/single-vs-double-stage-vacuum-transformer-oil-purifier/"
+    ],
+    "264": [
+      "Single-Stage vs. Double-Stage Vacuum Transformer Oil Purifiers: How to Choose"
+    ],
+    "265": [
+      "2026-12-24",
+      "5 min read",
+      "Transformer Oil Engineering"
+    ],
+    "267": [
+      "Selecting between a single-stage and double-stage high-vacuum transformer oil purifier comes down to three practical variables: transformer voltage class, required residual moisture and gas limits, and outage window length. Both configurations remove free water and fine particles, yet their vacuum curves behave differently once dissolved moisture drops below 15 ppm."
+    ],
+    "268": [
+      "A single-stage purifier relies on a rotary-vane vacuum pump to pull working vacuum around -0.08 to -0.095 MPa. This lowers the boiling point of water enough to evaporate free moisture and coarse dissolved gas at safe 55–65 °C oil temperatures. For distribution transformers up to 35 kV, workshop oil transfer, and light preventive drying, single-stage units offer lower capital cost and straightforward pump maintenance."
+    ],
+    "269": [
+      "A double-stage system places a Roots mechanical booster pump ahead of the rotary-vane backing pump. Because the Roots stage maintains high pumping speed at low absolute pressure, ultimate vacuum drops below 50 Pa. At that pressure, tightly bound dissolved water and gas flash out of mineral insulating oil rapidly across thin-film packing—supporting target outcomes of <= 5 ppm moisture, <= 0.1% gas content, and >= 70 kV dielectric breakdown voltage under IEC 60422 and ASTM D1816 test methods."
+    ],
+    "270": [
+      "For indoor transformer repair bays or compact distribution sites, open mobile units such as KV-TV3000 keep weight low and access open. For exposed outdoor utility yards in dusty or rainy regions, lockable weatherproof enclosures like KV-TV6000 protect gauges and PLC panels. Regional utilities managing multiple substations typically specify tandem-axle trailers like KV-TV12000T to cut high-volume outage turnaround time."
+    ],
+    "271": [
+      "Choose single-stage for routine distribution oil maintenance and tighter budgets; choose double-stage for >= 110 kV power transformers, vacuum oil filling, heavy moisture recovery, or short scheduled outage windows."
+    ],
+    "273": [
+      "/resources/coalescing-vs-vacuum-dehydration-turbine-hydraulic-oil/"
+    ],
+    "274": [
+      "Coalescing Separation vs. Vacuum Dehydration for Turbine and Hydraulic Oils"
+    ],
+    "275": [
+      "2026-12-24",
+      "5 min read",
+      "Turbine & Hydraulic Purification"
+    ],
+    "277": [
+      "Water enters industrial lubricating and hydraulic reservoirs in three forms: free water settled at the tank bottom, emulsified droplets turning the oil hazy, and dissolved moisture invisible to the eye. Choosing the right dehydration mechanism avoids overspending on heater energy or falling short of dryness targets."
+    ],
+    "278": [
+      "Physical coalescing-separation units such as KV-CD60 pass contaminated oil first through micro-fiber coalescing cartridges that merge microscopic water droplets into heavy drops, then through hydrophobic PTFE-coated separator barriers that block water while passing dry oil. Coalescing strips bulk free and emulsified water rapidly at modest electrical power draw without boiling temperatures—making it efficient for non-detergent turbine oils, light hydraulic oils, and marine lube circuits with good demulsibility."
+    ],
+    "279": [
+      "Physical coalescers cannot remove dissolved water below the oil's saturation point, nor can they degas entrained air or handle high-viscosity additive-heavy oils that resist gravity separation. Thin-film vacuum dehydrators like KV-VD60 spread warm oil (typically 50–65 °C) across high-surface-area packing under -0.08 to -0.098 MPa vacuum, vaporizing free, emulsified, and dissolved moisture together while preserving oil-soluble additives."
+    ],
+    "280": [
+      "Steam turbines with worn shaft seals can dump sudden slugs of free water into multi-thousand-liter oil sumps. Relying on vacuum evaporation alone consumes excess heater power and slows recovery. Combined skids like KV-VD150 knock down bulk free water in a coalescing pre-stage first, then polish remaining dissolved moisture and fine particles continuously through the vacuum chamber."
+    ],
+    "282": [
+      "/resources/iso-4406-iec-60422-oil-cleanliness-sizing-guide/"
+    ],
+    "283": [
+      "Understanding ISO 4406, IEC 60422, and ASTM D1816 When Sizing an Oil Purifier"
+    ],
+    "284": [
+      "2026-12-24",
+      "5 min read",
+      "Sizing & Standards"
+    ],
+    "286": [
+      "Industrial buyers routinely specify target cleanliness or dielectric numbers in RFQ documents without linking them to tank volume, viscosity, and target turnaround hours. Understanding how the core fluid standards translate into equipment sizing helps avoid undersized carts or unnecessarily large skids."
+    ],
+    "287": [
+      "ISO 4406 reports particle counts at 4, 6, and 14 micron as a three-number code (for example 16/14/11). Hydraulic servo valves and turbine bearings demand low fine-particle counts achieved by beta-rated 1–5 micron pleated fiberglass elements running in offline kidney-loop mode (KV-FC40, KV-FC100, or KV-VD60)."
+    ],
+    "288": [
+      "For mineral transformer oil, IEC 60422 guides maintenance limits for moisture, dissolved gas, and breakdown voltage, while ASTM D1816 defines standard dielectric breakdown test geometry. Achieving >= 70 kV breakdown requires removing both conducting cellulose fibers via 1–3 micron filtration and dissolved moisture via high-vacuum degassing (KV-TV series). Final test readings always depend on initial oil condition and number of circulation passes."
+    ],
+    "289": [
+      "For routine hydraulic kidney-loop filtration, size the cart flow rate to turn over the reservoir volume 1 to 2 times per hour. For transformer outage purification, multiply total transformer oil volume by 3 to 5 passes and divide by your available maintenance window—then verify local power grid voltage (380V / 415V / 480V, 50/60 Hz) and ambient operating conditions before finalizing pump and enclosure options."
+    ],
+    "296": [
+      "Engineering Desk & Direct Quotation"
+    ],
+    "297": [
+      "Share your oil type, viscosity, tank volume, target flow rate, and site voltage. Our engineering desk responds within 24–48 hours with a matched model configuration, lead time, and export quote."
+    ],
+    "299": [
+      "WhatsApp",
+      "+86 175 0399 6333",
+      "https://wa.me/8617503996333"
+    ],
+    "300": [
+      "Email",
+      "sales@klarvac.com",
+      "mailto:sales@klarvac.com"
+    ],
+    "301": [
+      "Website",
+      "klarvac.com"
+    ],
+    "302": [
+      "Location",
+      "Zhengzhou, Henan, China"
+    ],
+    "304": [
+      "Full Name",
+      "Company & Country",
+      "Work Email",
+      "WhatsApp / Phone",
+      "Model or Series of Interest",
+      "?model=",
+      "Oil Type & Flow Requirement",
+      "Site Power Supply (e.g., 380V 50Hz / 480V 60Hz)",
+      "Project Details"
+    ],
+    "305": [
+      "Send Inquiry by Email",
+      "mailto:sales@klarvac.com",
+      "Continue on WhatsApp"
+    ],
+    "308": [
+      "Privacy Policy"
+    ],
+    "309": [
+      "December 24, 2026"
+    ],
+    "311": [
+      "This website (https://klarvac.com) is operated by KLARVAC to provide technical product documentation and quotation support for industrial oil purification equipment."
+    ],
+    "312": [
+      "When you contact KLARVAC by email (sales@klarvac.com), WhatsApp (+86 175 0399 6333), or our inquiry form, we receive only the business contact and equipment sizing details you choose to share in order to prepare quotations and technical support."
+    ],
+    "313": [
+      "On our production domain (klarvac.com), we use Google Analytics 4 (GA4) to measure aggregate page visits and business interaction events (such as catalog downloads and inquiry clicks) without transmitting personal email addresses or phone numbers in event payloads. We also use Microsoft Clarity to review anonymized interaction patterns and improve page usability; all contact form fields are masked so entered personal details are not recorded."
+    ],
+    "314": [
+      "You may block or clear analytics cookies at any time through your browser settings without restricting access to KLARVAC technical pages or PDF catalog downloads."
+    ],
+    "315": [
+      "To request correction or deletion of business inquiry records held by KLARVAC, email sales@klarvac.com."
+    ]
+  },
+  "headings": {
+    "144": "Power Utilities, Substations & Transformer Service",
+    "145": "Power Generation Steam & Gas Turbines",
+    "146": "Steel Mills, Quarries & Heavy Plant Hydraulics",
+    "147": "High-Viscosity Gearboxes & Bulk Oil Conditioning",
+    "203": "Group 1 — Manufacturing Facility ISO Management Systems",
+    "205": "Group 2 — Representative Archived Patents",
+    "207": "Group 3 — AAA Enterprise Credit Ratings",
+    "209": "Group 4 — Historical Industrial Recognition Plaques",
+    "268": "How Single-Stage Vacuum Works",
+    "269": "What a Double-Stage Roots Booster Adds",
+    "270": "Matching Site Mobility & Enclosure",
+    "271": "Summary Selection Rule",
+    "278": "When Coalescing Separation Wins",
+    "279": "Where Thin-Film Vacuum Dehydration Takes Over",
+    "280": "Why Large Power Plants Combine Both",
+    "287": "ISO 4406 Particulate Cleanliness",
+    "288": "IEC 60422 and ASTM D1816 Dielectric Testing",
+    "289": "Practical Flow-Rate Sizing Rule",
+    "311": "Who We Are",
+    "312": "Information You Provide",
+    "313": "Analytics & Session Telemetry",
+    "314": "Cookies & Your Choices",
+    "315": "Contact for Privacy Requests"
+  }
+}

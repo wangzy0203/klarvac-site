@@ -1,0 +1,97 @@
+import {txt,values,ui,rows,pairs,bold,wa,models,catalog,pages,applications,anchors,credentialGroups,faq,articles,links,contact,nav} from './data.mjs'
+import {img,link,btn,dl,e,each,icon,p,h2,h3,intro,head,metrics,cards,figure,key,table,asset,chat,topicLink} from './parts.mjs'
+import {home,products,category,product,banner} from './equipment.mjs'
+
+const modelPath=code=>models.find(m=>m.code===code).path
+function applicationPage(){
+ return intro(txt(141),txt(142))+`<div class="wrap duties">${each(applications,({title,codes,body},i)=>`<section class="duty" id="duty-${i+1}" data-topic="${e(title)}">
+ ${img(['kv-tv6000-8','kv-vd150-6','kv-fc100-8','kv-hv50-6'][i],title,'','',!i)}
+ <div>${h2(title)}${p(body)}<div class="tags">${each(codes,c=>link(modelPath(c),c,'','rise'))}</div>
+ <div class="actions">${link(topicLink(title),ui(38),'textlink','arrow')}${link(chat(null,title),wa,'textlink','wa')}</div></div>
+ </section>`)}</div>
+ <section class="wrap band pale">${head(catalog.matchTitle,catalog.matchIntro)}${table(catalog.symptoms,catalog.matchTitle,'comparison')}${btn('/products/',ui(41,1))}</section>`
+}
+function about(){
+ const stages=rows(177,6)
+ const galleries=[pairs(values(184)),pairs(values(185).slice(-10)),pairs(values(186).slice(-6))]
+ const section=(i,cls,body)=>`<section class="wrap band ${cls}" id="${anchors[i][1].slice(1)}">${body}</section>`
+ return intro(txt(154),txt(155))+
+ `<nav class="wrap anchors" aria-label="${ui(13)}">${each(anchors,([s,url])=>link(url,s))}</nav>`+
+ section(0,'heritage',`${head(txt(160),txt(161))}${metrics(pairs(values(162)))}
+ <div class="campus">${each(rows(164,2),(r,i)=>figure(r,!i))}</div>
+ <ol class="timeline">${each(rows(167,5),([year,body])=>`<li><b>${year}</b>${p(body)}</li>`)}</ol>`)+
+ section(1,'dark workshop',`${head(txt(174),txt(175))}
+ <div class="photos bays">${each(galleries[0],r=>figure(r))}</div>
+ <div class="stages">${each(stages,([title,body],i)=>`<div><span class="kicker">W0${i+1}</span>${h3(title)}${p(body)}</div>`)}</div>
+ <div class="photos process">${each(galleries[1],r=>figure(r))}</div>
+ <div class="photos assembly">${each(galleries[2],r=>figure(r))}</div>`)+
+ section(2,'quality',`${head(txt(189),txt(190))}${cards(rows(192,4),'two')}
+ <div class="steps">${each(values(197),s=>`<span>${e(s)}</span>`)}</div>${p(txt(198))}`)+
+ section(3,'pale',`${h2(txt(201))}${each(credentialGroups,({name,keys,note},i)=>`<div class="credentials">
+ ${h3(name)}<div class="proofs">${each(keys,(id,index)=>img(id,name+' · '+(index+1),'credential','draggable="false"'))}</div>
+ <p${i===0?' class="notice"':''}>${e(note)}</p></div>`)}`)+
+ section(4,'logistics',`${head(txt(213),txt(214))}<div class="photos">${each(pairs(values(216).slice(-6)),([id,s])=>figure([id,txt(216)+' · '+s]))}</div><ul class="documents">${each(values(215),s=>`<li>${e(s)}</li>`)}</ul>`)+
+ section(5,'service pale',`${h2(txt(219))}${cards(rows(221,4),'two')}${table(rows(226,3),txt(219),'comparison')}${p(txt(229))}${btn('/products/kv-el/',links[3][0])}`)
+}
+function cases(){
+ return intro(txt(235),txt(236))+`<div class="wrap stories">${each(rows(238,8),([name,raw,code,body],i)=>`<a href="${modelPath(code)}">${img(key(raw),body,'','',!i)}
+ <span class="kicker">${code}${icon('rise')}</span>${h2(name)}${p(body)}</a>`)}</div>`
+}
+const guides=['kv-tv3000-8','kv-vd150-6','kv-fc100-8']
+function resources(){
+ return intro(txt(252))+banner(true)+`<section class="wrap band guides">
+ ${each(articles,(a,i)=>`<a href="${a.path}">${img(guides[i],a.title)}<span class="kicker">${e(a.category)}</span>${h2(a.title)}<span class="textlink">${ui(40)}${icon('arrow')}</span></a>`)}
+ </section><section class="wrap band pale faq">${h2(txt(252).split(' & ').at(-1))}
+ ${each(faq,([q,a])=>`<details><summary>${e(q)}</summary>${p(a)}</details>`)}</section>`
+}
+const prose=items=>each(items,([t,b])=>h2(t)+p(b))
+function guide(i){
+ const a=articles[i]
+ return `<article class="wrap reading"><span class="kicker">${e(a.category)}</span><h1>${e(a.title)}</h1><time datetime="${a.date}">${a.date} · ${a.time}</time>
+ <div class="prose">${p(a.intro)}${img(guides[i],a.title,'','',true)}${prose(a.sections)}
+ <div class="actions">${btn(contact,txt(113,2))}${link('/resources/',ui(39),'textlink','arrow')}</div></div></article>`
+}
+function privacy(){
+ return `<article class="wrap reading"><h1>${txt(308)}</h1><time>${txt(309)}</time><div class="prose">${prose(rows(311,5).map(([s],i)=>[bold(311+i),s]))}</div></article>`
+}
+function inquiry(){
+ const labels=values(304).filter(x=>x!=='?model=')
+ const fields=['name','company','email','tel','oil','power','details']
+ const field=i=>{
+  const label=labels[i+(i>3?1:0)]
+  const attr=`id="${fields[i]}" data-label="${e(label)}" data-clarity-mask="true" placeholder="${e(ui(55+i))}"${[0,1,2,4].includes(i)?' required':''}`
+  return `<label class="${i>3?'wide':''}"><span>${e(label)}${[0,1,2,4].includes(i)?' *':''}</span>
+  ${i===6?`<textarea ${attr} rows="4" maxlength="1200"></textarea>`:`<input type="${i===2?'email':i===3?'tel':'text'}" ${attr} maxlength="160" autocomplete="${['name','organization','email','tel'][i]||'off'}">`}</label>`
+ }
+ const choices=[ui(53),...models.map(m=>m.code),...catalog.groups,...applications.map(a=>a.title),txt(141)]
+ const data=rows(299,4)
+ return intro(txt(296),txt(297))+`<div class="wrap inquiry-layout">
+ <aside class="channels">${each(data,([name,value],i)=>`<div><b>${e(name)}</b>${i===3?p(value):link([chat(),txt(300,2),'/'][i],value,'','rise')}</div>`)}</aside>
+ <div><form id="inquiry" novalidate data-clarity-mask="true">
+ <p class="wide notice" id="prefill" hidden data-format="${ui(52)}"></p>
+ ${field(0)}${field(1)}${field(2)}${field(3)}
+ <div class="wide picker" data-clarity-mask="true">
+ <span id="choose-label">${e(labels[4])}</span>
+ <button type="button" id="choose" aria-labelledby="choose-label choose" aria-haspopup="listbox" aria-controls="choices" aria-expanded="false" data-clarity-mask="true">${e(ui(53))}</button>
+ <div id="choices" role="listbox" tabindex="-1" aria-labelledby="choose-label" hidden>
+ ${each(choices,(s,i)=>`<div role="option" id="choice-${i}" aria-selected="${i===0}">${e(s)}</div>`)}</div></div>
+ ${field(4)}${field(5)}${field(6)}
+ <p id="error" role="alert" class="wide" hidden>${e(ui(46))}</p>
+ <button class="btn wide" type="submit" disabled>${e(txt(113,2))}${icon('arrow')}</button></form>
+ <section id="prepared" hidden tabindex="-1" data-clarity-mask="true">
+ ${h2(ui(47))}${p(ui(48))}<pre data-clarity-mask="true" tabindex="0"></pre>
+ <div class="actions"><button class="btn" id="send-email" data-event="email_inquiry_click" data-base="${txt(305,1)}">${txt(305)}</button>
+ <button class="btn" id="send-wa" data-event="whatsapp_click" data-base="${txt(299,2)}">${txt(305,2)}</button>
+ <button class="textlink" type="button" id="copy">${ui(49)}</button></div>
+ <p role="status" id="copied" data-ok="${ui(50)}" data-fallback="${ui(51)}"></p></section></div></div>`
+}
+function missing(){
+ return `<section class="wrap missing"><div><span class="kicker">404</span><h1>${pages[24].label}</h1>${p(ui(42))}
+ <div class="actions">${btn('/',ui(41))}${link('/products/',ui(41,1),'textlink','arrow')}${link(contact,ui(41,2),'textlink','arrow')}${dl(txt(134))}</div></div>${img('kv-fc100-1-sm',models[1].name)}</section>`
+}
+export function content(i){
+ if(i>=2&&i<=4)return category(i-2)
+ if(i>=5&&i<=14)return product(i-5)
+ if(i>=19&&i<=21)return guide(i-19)
+ return ({0:home,1:products,15:applicationPage,16:about,17:cases,18:resources,22:inquiry,23:privacy,24:missing})[i]()
+}
