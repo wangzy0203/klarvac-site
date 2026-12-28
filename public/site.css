@@ -270,33 +270,30 @@ time{display:block;margin:20px 0 36px;color:var(--slate)}
 .prose img{margin-top:38px;width:100%;max-height:450px;object-fit:cover}
 .prose .actions{margin-top:52px}
 /* Inquiry */
-#inquiry .trap{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.page-22 .intro{padding-block:26px 42px}
+.page-22 h1{max-width:none;font-size:clamp(38px,3.55vw,68px)}
 #inquiry button:disabled{cursor:wait;opacity:.75}
 #result{margin-bottom:22px;background:#fff;border-left:4px solid var(--green);padding:14px 18px}
-#result:has(#fallback:not([hidden])){border-color:#952414}
+#result:has(#success[hidden]){border-color:#952414}
 #prepared #result p{margin:0;color:var(--ink)}
-#prepared #result #limited:not([hidden])+#fallback{margin-top:10px}
 #prepared pre{margin:18px 0}
 .inquiry-layout{display:grid;grid-template-columns:minmax(248px,.7fr) minmax(0,1.5fr);gap:var(--gap);padding-bottom:var(--band);align-items:start}
 .channels{display:grid;gap:24px;overflow-wrap:anywhere}
 .channels b{font-weight:570;font-size:14px;color:#d5dfda}
 .channels a{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:680}
 .channels .i{color:var(--yellow);width:17px}
-#inquiry{display:grid;grid-template-columns:1fr 1fr;gap:22px 18px}
+#inquiry{display:grid;gap:20px}
+.contact-options{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+#contact-hint,.privacy-note,#fast,#error{font-size:14px;line-height:1.5}
+.privacy-note{text-align:center;margin-top:-10px}
 .wide{grid-column:1/-1}
 #inquiry span{display:block;font-size:14px;font-weight:680;margin-bottom:8px}
-input,textarea,#choose{width:100%;padding:13px 14px;border:1px solid #aab7ae;background:white;border-radius:0;line-height:1.5}
+input,textarea{width:100%;padding:13px 14px;border:1px solid #aab7ae;background:white;border-radius:0;line-height:1.5}
 input::placeholder,textarea::placeholder{color:#5c6861}
-textarea{resize:vertical}
+textarea{resize:vertical;display:block}
 [aria-invalid=true]{border-color:#a52a16}
-#error{color:#952414}
-#choose{position:relative;padding-right:36px}
-#choose:after{content:"";position:absolute;inset:19px 18px auto auto;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;rotate:45deg}
-.picker{position:relative}
-#choices{border:1px solid var(--green);max-height:min(40svh,320px);overflow:auto;overscroll-behavior:contain}
-[role=option]{padding:10px 14px;cursor:pointer}
-[role=option][aria-selected=true]{font-weight:700}
-[role=option]:is(:hover,.current){background:var(--green);color:white}
+#error{color:#952414;font-weight:620}
+#fast{background:var(--warm);border-left:4px solid var(--yellow);padding:12px 14px;color:var(--ink)}
 #prepared{margin-top:36px;padding:28px;background:var(--warm);animation:appear .35s var(--ease)}
 #prepared p{margin-top:16px}
 pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:18px}
@@ -455,7 +452,15 @@ pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:white;pa
  .credential{max-width:100%;max-height:140px}
  .notice{padding:18px;font-size:15px}
  .prose{font-size:16px}
- .channels,#inquiry{grid-template-columns:1fr}
+ .page-22 .intro{padding-block:6px 22px}
+ .page-22 h1{font-size:clamp(28px,8vw,38px)}
+ .channels,.contact-options{grid-template-columns:1fr}
+ #inquiry{gap:15px}
+ .contact-options{row-gap:12px}
+ #contact-hint,.privacy-note{font-size:13px}
+ #inquiry span{margin-bottom:5px}
+ #inquiry input,#inquiry textarea{padding:10px 12px}
+ .privacy-note{margin-top:-6px}
  #prepared{padding:20px 14px}
  .actions{gap:8px 18px}
  .btn{gap:14px;padding:13px 17px;min-height:48px}
@@ -476,14 +481,6 @@ pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:white;pa
 dialog.leaving[open],dialog.leaving::backdrop{animation:dismiss .16s ease-in!important}
 @media(prefers-reduced-motion:no-preference){
  #drawer.leaving[open]{animation:slide-out .19s ease-in!important}
-}
-#choices{transition:opacity .15s,display .15s allow-discrete}
-#choices[hidden]{opacity:0}
-@starting-style{#choices:not([hidden]){opacity:0}}
-
-@media(max-width:800px){
- html:has(#choices:not([hidden])){overflow:hidden}
- #choices{max-height:min(36svh,270px)}
 }
 @media(min-width:801px){
  .anchors{margin-right:var(--end);padding-right:0;box-shadow:var(--end) 0 0 var(--green)}

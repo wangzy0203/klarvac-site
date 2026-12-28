@@ -144,80 +144,58 @@
  })
 
  function inquiry(){
-  const form=$('#inquiry'),fields=all('[data-label]',form),summary=$('#prepared'),pre=$('pre',summary),alert=$('#error'),feedback=$('#copied')
-  const choose=$('#choose'),list=$('#choices'),options=all('[role=option]',list),prefill=$('#prefill')
-  const submit=$('button[type=submit]',form),label=submit.firstChild,idle=label.textContent,result=$('#result')
+  const form=$('#inquiry'),fields=all('[data-label]',form),summary=$('#prepared'),pre=$('pre',summary),feedback=$('#copied')
+  const submit=$('button[type=submit]',form),label=submit.firstChild,idle=label.textContent
+  const {email,whatsapp,inferred_product:product,form_loaded_at:loaded}=form.elements
+  const error=$('#error'),fast=$('#fast')
+  loaded.value=Date.now()
+  form.elements.page_url.value=location.origin+location.pathname
+  form.elements.page_lang.value=document.documentElement.lang
+  // Only copy catalog values. Never send a raw referrer, query string or fragment.
+  const products=JSON.parse(product.dataset.products)
+  function infer(value){
+   const key=value?.trim().toLowerCase()
+   return products.find(row=>row.some(alias=>alias.toLowerCase()===key))?.[0]||''
+  }
   const search=new URLSearchParams(location.search)
-  const selection=search.get('model')||search.get('topic')
-  let chosen=0,cursor=0
-  function close(focus=false){
-   list.hidden=true
-   choose.setAttribute('aria-expanded','false')
-   if(focus)choose.focus({preventScroll:true})
+  product.value=infer(search.get('model'))||infer(search.get('series'))
+  if(!product.value&&document.referrer){
+   const ref=new URL(document.referrer)
+   if(ref.origin===location.origin)product.value=infer(ref.pathname)
   }
-  function highlight(i){
-   cursor=(i+options.length)%options.length
-   options.forEach((o,j)=>o.classList.toggle('current',cursor===j))
-   list.setAttribute('aria-activedescendant',options[cursor].id)
-   options[cursor].scrollIntoView({block:'nearest'})
-  }
-  function open(){
-   list.hidden=false
-   choose.setAttribute('aria-expanded','true')
-   if(mobile.matches)choose.parentElement.scrollIntoView({block:'center'})
-   list.focus({preventScroll:true});highlight(chosen)
-  }
-  function updateSummary(){
-   result.hidden=true
+  function resetFeedback(){
+   summary.hidden=fast.hidden=error.hidden=true
    feedback.textContent=''
-   const lines=fields.map(f=>[f.dataset.label,f.value.trim()])
-   summary.hidden=!lines.some(([,s])=>s)
-   lines.splice(4,0,[$('#choose-label').textContent,choose.textContent])
-   pre.textContent=summary.hidden?'':lines.filter(([,s])=>s).map(r=>r.join(': ')).join('\n')
+   for(const f of [email,whatsapp])f.removeAttribute('aria-invalid')
   }
-  function select(i,initial=false){
-   chosen=i
-   choose.textContent=options[i].textContent
-   options.forEach((o,j)=>o.setAttribute('aria-selected',String(i===j)))
-   prefill.hidden=!initial
-   if(initial)prefill.textContent=prefill.dataset.format.replace('{SELECTION}',choose.textContent)
-   close(!initial);updateSummary()
-  }
-  const matched=options.findIndex(o=>o.textContent.toLowerCase()===selection?.trim().toLowerCase())
-  if(matched>0)select(matched,true)
-  choose.addEventListener('click',()=>list.hidden?open():close(true))
-  choose.addEventListener('keydown',ev=>{if(['ArrowDown','ArrowUp'].includes(ev.key)){ev.preventDefault();open()}})
-  options.forEach((opt,i)=>opt.addEventListener('click',()=>select(i)))
-  document.addEventListener('click',ev=>{if(!ev.target.closest('.picker'))close()})
-  list.addEventListener('focusout',ev=>{if(ev.relatedTarget&&!ev.relatedTarget.closest('.picker'))close()})
-  list.addEventListener('keydown',ev=>{
-   if(ev.key==='Tab'){close(true);return}
-   const actions={ArrowUp:()=>highlight(cursor-1),ArrowDown:()=>highlight(cursor+1),Home:()=>highlight(0),End:()=>highlight(options.length-1),Escape:()=>close(true),Enter:()=>select(cursor),' ':()=>select(cursor)}
-   if(Object.hasOwn(actions,ev.key)){ev.preventDefault();actions[ev.key]()}
-  })
-  for(const f of fields){
-   f.addEventListener('input',()=>{updateSummary();f.removeAttribute('aria-invalid')})
+  form.addEventListener('input',resetFeedback)
+  function validate(){
+   const address=email.value.trim(),phone=whatsapp.value.trim(),missing=!address&&!phone
+   const invalidEmail=missing||!!address&&(!email.validity.valid||!/^.{1,64}@[^\s@]+\.[^\s@]+$/.test(address)
+    ||/^\.+|\.@|\.\.|%(?:25)*0[ad]/i.test(address))
+   const invalidPhone=missing||!!phone&&(!/^\+?[0-9\p{Zs}()./-]+$/u.test(phone)||phone.replace(/\D/g,'').length<6)
+   if(invalidEmail)email.setAttribute('aria-invalid','true')
+   if(invalidPhone)whatsapp.setAttribute('aria-invalid','true')
+   if(!invalidEmail&&!invalidPhone)return true
+   error.hidden=false
+   ;(invalidEmail?email:whatsapp).focus()
+   return false
   }
   form.addEventListener('submit',async ev=>{
    ev.preventDefault()
    if(submit.disabled)return
-   updateSummary()
-   const invalid=fields.filter(f=>!f.validity.valid||(f.required&&!f.value.trim())||(f.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value)))
-   fields.forEach(f=>f.setAttribute('aria-invalid',String(invalid.includes(f))))
-   alert.hidden=!invalid.length
-   if(invalid.length){invalid[0].focus();return}
+   resetFeedback()
+   if(!validate())return
    const body=new URLSearchParams(new FormData(form))
-   body.set('model',choose.textContent)
-   close()
    for(const control of form.elements)control.disabled=true
    label.textContent=submit.dataset.sending
    const controller=new AbortController()
    const timeout=setTimeout(()=>controller.abort(),20000)
-   let sent=false,limited=false
+   let status=0,data
    try{
     const response=await fetch(form.action,{method:'POST',mode:'same-origin',redirect:'error',body,signal:controller.signal})
-    limited=response.status===429
-    sent=response.status===200&&(await response.json())?.ok===true
+    status=response.status
+    data=await response.json()
    }catch{
     // Network errors, timeouts and non-JSON responses leave the manual options available.
    }finally{
@@ -225,11 +203,28 @@
     for(const control of form.elements)control.disabled=false
     label.textContent=idle
    }
+   if(status===422&&(data?.code==='fast_submit'||data?.error===fast.textContent)){
+    // Recover from a missing timestamp or a device clock ahead of the server.
+    if(Number.isSafeInteger(data.server_time_ms))loaded.value=data.server_time_ms
+    fast.hidden=false
+    submit.focus({preventScroll:true})
+    fast.scrollIntoView({block:'center'})
+    return
+   }
+   if(status===422&&data?.error===error.textContent){
+    error.hidden=false
+    error.scrollIntoView({block:'center'})
+    return
+   }
+   const sent=status===200&&data?.ok===true
    $('#success').hidden=!sent
-   $('#limited').hidden=!limited
-   $('#fallback').hidden=sent
-   result.hidden=false
-   if(sent)form.dispatchEvent(new Event('generate_lead'))
+   $('#limited').hidden=status!==429
+   $('#fallback').hidden=sent||status===429
+   const lines=fields.filter(f=>f.value.trim()).map(f=>f.dataset.label+': '+f.value.trim())
+   if(product.value)lines.push('Product / Model (Page Context): '+product.value)
+   pre.textContent=lines.join('\n')
+   summary.hidden=false
+   if(sent&&!body.get('website'))form.dispatchEvent(new Event('generate_lead'))
    summary.focus({preventScroll:true});summary.scrollIntoView({block:'start'})
   })
   async function copy(){
@@ -243,7 +238,7 @@
   $('#copy').addEventListener('click',copy)
   // Keep private details out of href attributes and automatic outbound-link telemetry.
   $('#send-email').addEventListener('click',ev=>{
-   const href=ev.currentTarget.dataset.base+'?subject='+encodeURIComponent($('h1').textContent+' · '+choose.textContent)+'&body='+encodeURIComponent(pre.textContent)
+   const href=ev.currentTarget.dataset.base+'?subject='+encodeURIComponent([$('h1').textContent,product.value].filter(Boolean).join(' · '))+'&body='+encodeURIComponent(pre.textContent)
    copy()
    location.assign(href)
   })

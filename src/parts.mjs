@@ -87,7 +87,7 @@ function schema(page){
  return [trail,type('WebPage')]
 }
 function meta(page){
- const revision=page.path===contact?'?v=20261228':''
+ const revision=page.path===contact?'?v=20261228-form4':''
  const tags={title:page.title,description:page.description,image:share,'image:width':'1200','image:height':'630','image:alt':txt(70),url:page.url,type:articles.some(x=>x.path===page.path)?'article':'website',site_name:brand,locale:'en_US'}
  return `<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
  <meta name="theme-color" content="#1D4233"><meta http-equiv="x-dns-prefetch-control" content="off">

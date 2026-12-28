@@ -1,4 +1,4 @@
-import {txt,values,ui,inquiryCopy as copy,rows,pairs,bold,wa,models,catalog,pages,applications,anchors,credentialGroups,faq,articles,links,contact,nav} from './data.mjs'
+import {txt,values,ui,inquiryCopy as copy,rows,pairs,bold,wa,models,catalog,categories,pages,applications,anchors,credentialGroups,faq,articles,links,contact,nav} from './data.mjs'
 import {img,link,btn,dl,e,each,icon,p,h2,h3,intro,head,metrics,cards,figure,key,table,asset,chat,topicLink} from './parts.mjs'
 import {home,products,category,product,banner} from './equipment.mjs'
 
@@ -55,37 +55,47 @@ function privacy(){
  return `<article class="wrap reading"><h1>${txt(308)}</h1><time>${txt(309)}</time><div class="prose">${prose(rows(311,5).map(([s],i)=>[bold(311+i),s]))}</div></article>`
 }
 function inquiry(){
- const labels=values(304).filter(x=>x!=='?model=')
- const fields=['name','company','email','tel','oil','power','details']
- const field=i=>{
-  const label=labels[i+(i>3?1:0)]
-  const attr=`id="${fields[i]}" name="${fields[i]}" data-label="${e(label)}" data-clarity-mask="true" placeholder="${e(ui(55+i))}"${[0,1,2,4].includes(i)?' required':''}`
-  return `<label class="${i>3?'wide':''}"><span>${e(label)}${[0,1,2,4].includes(i)?' *':''}</span>
-  ${i===6?`<textarea ${attr} rows="4" maxlength="1200"></textarea>`:`<input type="${i===2?'email':i===3?'tel':'text'}" ${attr} maxlength="160" autocomplete="${['name','organization','email','tel'][i]||'off'}">`}</label>`
+ const field=(name,type)=>{
+  const label=copy[name+'_label']
+  const attr=`id="${name}" name="${name}" data-label="${e(label)}" data-clarity-mask="true" placeholder="${e(copy[name+'_placeholder'])}"`
+  const contact=type==='email'||type==='tel'
+  return `<label${contact?'':' class="wide"'}><span>${e(label)}</span>
+  ${name==='message'?`<textarea ${attr} rows="3" maxlength="1200"></textarea>`:`<input type="${type}" ${attr} maxlength="160" autocomplete="${contact?type:'name'}"${contact?' aria-describedby="contact-hint" aria-errormessage="error"':''}>`}</label>`
  }
- const choices=[ui(53),...models.map(m=>m.code),...catalog.groups,...applications.map(a=>a.title),txt(141)]
+ const products=[
+  ...models.map(m=>[m.code,m.name,m.path]),
+  ...categories.map(({path,title,codes},i)=>{
+   const group=catalog.groups[i]
+   const families=codes.map(code=>code.replace(/[0-9].*$/,''))
+   return [group,path,title,path.split('/')[2],String(i+1),'0'+(i+1),group.split(' · ')[0],...new Set(families)]
+  }),
+  ...catalog.groups.slice(categories.length).map(group=>[group])
+ ]
  const data=rows(299,4)
- return intro(txt(296),txt(297))+`<div class="wrap inquiry-layout">
+ return intro(txt(296))+`<div class="wrap inquiry-layout">
  <aside class="channels">${each(data,([name,value],i)=>`<div><b>${e(name)}</b>${i===3?p(value):link([chat(),txt(300,2),'/'][i],value,'','rise')}</div>`)}</aside>
  <div><form id="inquiry" method="post" action="/api/inquiry.php" novalidate data-clarity-mask="true">
- <p class="wide">${e(copy.dispatch_note)}</p>
- <label class="trap" aria-hidden="true" data-clarity-mask="true">${e(copy.honeypot_label)}
+ <input type="hidden" name="page_url" value="${pages[22].url}" data-clarity-mask="true">
+ <input type="hidden" name="page_lang" value="en" data-clarity-mask="true">
+ <input type="hidden" name="inferred_product" data-products="${e(JSON.stringify(products))}" data-clarity-mask="true">
+ <input type="hidden" name="form_loaded_at" data-clarity-mask="true">
+ <label hidden aria-hidden="true" data-clarity-mask="true">${e(copy.honeypot_label)}
  <input type="text" name="website" maxlength="160" tabindex="-1" autocomplete="off" data-clarity-mask="true"></label>
- <p class="wide notice" id="prefill" data-clarity-mask="true" hidden data-format="${ui(52)}"></p>
- ${field(0)}${field(1)}${field(2)}${field(3)}
- <div class="wide picker" data-clarity-mask="true">
- <span id="choose-label">${e(labels[4])}</span>
- <button type="button" id="choose" aria-labelledby="choose-label choose" aria-haspopup="listbox" aria-controls="choices" aria-expanded="false" data-clarity-mask="true">${e(ui(53))}</button>
- <div id="choices" data-clarity-mask="true" role="listbox" tabindex="-1" aria-labelledby="choose-label" hidden>
- ${each(choices,(s,i)=>`<div data-clarity-mask="true" role="option" id="choice-${i}" aria-selected="${i===0}">${e(s)}</div>`)}</div></div>
- ${field(4)}${field(5)}${field(6)}
- <p id="error" role="alert" class="wide" hidden>${e(copy.validation_error_message)}</p>
- <button class="btn wide" type="submit" data-clarity-mask="true" data-sending="${e(copy.submitting_button)}" disabled>${e(copy.submit_button)}${icon('arrow')}</button></form>
+ ${field('name','text')}
+ <div class="contact-options wide" role="group" aria-labelledby="contact-hint">
+ ${field('email','email')}${field('whatsapp','tel')}
+ <p id="contact-hint" class="wide">${e(copy.contact_hint)}</p>
+ <p id="error" role="alert" class="wide" hidden>${e(copy.validation_error)}</p>
+ </div>
+ ${field('message')}
+ <p id="fast" role="alert" class="wide" hidden>${e(copy.fast_submit_retry)}</p>
+ <button class="btn wide" type="submit" data-clarity-mask="true" data-sending="${e(copy.submitting_button)}" disabled>${e(copy.submit_button)}${icon('arrow')}</button>
+ <p class="wide privacy-note">${e(copy.privacy_note)}</p></form>
  <section id="prepared" hidden tabindex="-1" data-clarity-mask="true">
- <div id="result" role="status" aria-live="polite" hidden data-clarity-mask="true">
+ <div id="result" role="status" aria-live="polite" data-clarity-mask="true">
  <p id="success" hidden>${e(copy.success_message)}</p>
- <p id="limited" hidden>${e(copy.rate_limit_message)}</p>
- <p id="fallback" hidden>${e(copy.fallback_error_message)}</p>
+ <p id="limited" hidden>${e(copy.rate_limit_error)}</p>
+ <p id="fallback" hidden>${e(copy.fallback_error)}</p>
  </div>
  ${h2(ui(47))}<pre data-clarity-mask="true" tabindex="0"></pre>
  <div class="actions"><button type="button" class="btn" id="send-email" data-clarity-mask="true" data-event="email_inquiry_click" data-base="${txt(305,1)}">${txt(305)}</button>
