@@ -16,7 +16,13 @@ ${pages.slice(0,-1).map(p=>`  <url><loc>${p.url}</loc><lastmod>${date}</lastmod>
 </urlset>\n`
 for(const [file,data] of Object.entries({'sitemap.xml':sitemap,'llms.txt':llms,'llms-full.txt':fullText(),'robots.txt':`User-agent: *\nAllow: /\nSitemap: ${host}/sitemap.xml\n`}))writeFileSync('public/'+file,data)
 rmSync('dist',{recursive:true,force:true})
-cpSync('public','dist',{recursive:true,filter:f=>!f.endsWith('.DS_Store')})
+const rules='api/_private/.htaccess'
+cpSync('public','dist',{recursive:true,filter:f=>!f.endsWith('.DS_Store')&&
+ (!f.includes('/api/_private/')||f.endsWith('/'+rules))})
+const protection=readFileSync('dist/'+rules,'utf8')
+assert.ok(protection.includes('Require all denied')&&protection.includes('Deny from all'))
+assert.ok(readFileSync('dist/.htaccess','utf8').includes('^api/_private'))
+assert.ok(readFileSync('dist/api/inquiry.php','utf8').startsWith('<?php'))
 for(const page of pages){
  const dir='dist'+page.path
  if(dir.endsWith('/'))mkdirSync(dir,{recursive:true})

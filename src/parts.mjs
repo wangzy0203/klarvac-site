@@ -48,11 +48,12 @@ function logo(compact=false){
  return `<a href="/" class="logo" aria-label="${e(ui(9))}"><img alt="${brand}" src="/images/${name}-dark.svg" width="${w}" height="${h}"></a>`
 }
 function header(page){
+ const mask=page.path===contact?' data-clarity-mask="true"':''
  const menu=`<nav aria-label="${ui(10)}">${each(nav,([s,url])=>link(url,s,'','',page.path.startsWith(url)?'aria-current="'+(page.path===url?'page':'location')+'"':''))}</nav>${dl(downloadText,'rail-download')}`
  return `<a class="skip" href="#main">${ui(8)}</a>
  <header class="rail">${logo()}${menu}</header>
- <div class="top">${logo(true)}<button type="button" aria-label="${ui(16)}" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" id="menu"><span></span><span></span></button></div>
- <dialog id="drawer" aria-label="${ui(10)}"><div class="drawer-top">${logo(true)}<button class="close" type="button" autofocus aria-label="${ui(17)}">${icon('close')}</button></div>${menu}</dialog>`
+ <div class="top">${logo(true)}<button${mask} type="button" aria-label="${ui(16)}" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" id="menu"><span></span><span></span></button></div>
+ <dialog id="drawer" aria-label="${ui(10)}"><div class="drawer-top">${logo(true)}<button${mask} class="close" type="button" autofocus aria-label="${ui(17)}">${icon('close')}</button></div>${menu}</dialog>`
 }
 function dock(page){
  const m=models.find(m=>m.path===page.path),topic=page.idx===15?txt(141):null
@@ -86,6 +87,7 @@ function schema(page){
  return [trail,type('WebPage')]
 }
 function meta(page){
+ const revision=page.path===contact?'?v=20261228':''
  const tags={title:page.title,description:page.description,image:share,'image:width':'1200','image:height':'630','image:alt':txt(70),url:page.url,type:articles.some(x=>x.path===page.path)?'article':'website',site_name:brand,locale:'en_US'}
  return `<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
  <meta name="theme-color" content="#1D4233"><meta http-equiv="x-dns-prefetch-control" content="off">
@@ -98,7 +100,7 @@ function meta(page){
  <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon-simplified.svg" type="image/svg+xml">
  <link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
  <link rel="preload" as="font" type="font/woff2" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" crossorigin>
- <link rel="stylesheet" href="/site.css"><script defer src="/site.js"></script><script defer src="/analytics-config.js"></script>
+ <link rel="stylesheet" href="/site.css${revision}"><script defer src="/site.js${revision}"></script><script defer src="/analytics-config.js${revision}"></script>
  <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':schema(page)}).replaceAll('<','\\u003c')}</script>`
 }
 export function render(page,body){

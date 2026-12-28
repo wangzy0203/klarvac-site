@@ -1,4 +1,4 @@
-import {txt,values,ui,rows,pairs,bold,wa,models,catalog,pages,applications,anchors,credentialGroups,faq,articles,links,contact,nav} from './data.mjs'
+import {txt,values,ui,inquiryCopy as copy,rows,pairs,bold,wa,models,catalog,pages,applications,anchors,credentialGroups,faq,articles,links,contact,nav} from './data.mjs'
 import {img,link,btn,dl,e,each,icon,p,h2,h3,intro,head,metrics,cards,figure,key,table,asset,chat,topicLink} from './parts.mjs'
 import {home,products,category,product,banner} from './equipment.mjs'
 
@@ -59,7 +59,7 @@ function inquiry(){
  const fields=['name','company','email','tel','oil','power','details']
  const field=i=>{
   const label=labels[i+(i>3?1:0)]
-  const attr=`id="${fields[i]}" data-label="${e(label)}" data-clarity-mask="true" placeholder="${e(ui(55+i))}"${[0,1,2,4].includes(i)?' required':''}`
+  const attr=`id="${fields[i]}" name="${fields[i]}" data-label="${e(label)}" data-clarity-mask="true" placeholder="${e(ui(55+i))}"${[0,1,2,4].includes(i)?' required':''}`
   return `<label class="${i>3?'wide':''}"><span>${e(label)}${[0,1,2,4].includes(i)?' *':''}</span>
   ${i===6?`<textarea ${attr} rows="4" maxlength="1200"></textarea>`:`<input type="${i===2?'email':i===3?'tel':'text'}" ${attr} maxlength="160" autocomplete="${['name','organization','email','tel'][i]||'off'}">`}</label>`
  }
@@ -67,22 +67,30 @@ function inquiry(){
  const data=rows(299,4)
  return intro(txt(296),txt(297))+`<div class="wrap inquiry-layout">
  <aside class="channels">${each(data,([name,value],i)=>`<div><b>${e(name)}</b>${i===3?p(value):link([chat(),txt(300,2),'/'][i],value,'','rise')}</div>`)}</aside>
- <div><form id="inquiry" novalidate data-clarity-mask="true">
- <p class="wide notice" id="prefill" hidden data-format="${ui(52)}"></p>
+ <div><form id="inquiry" method="post" action="/api/inquiry.php" novalidate data-clarity-mask="true">
+ <p class="wide">${e(copy.dispatch_note)}</p>
+ <label class="trap" aria-hidden="true" data-clarity-mask="true">${e(copy.honeypot_label)}
+ <input type="text" name="website" maxlength="160" tabindex="-1" autocomplete="off" data-clarity-mask="true"></label>
+ <p class="wide notice" id="prefill" data-clarity-mask="true" hidden data-format="${ui(52)}"></p>
  ${field(0)}${field(1)}${field(2)}${field(3)}
  <div class="wide picker" data-clarity-mask="true">
  <span id="choose-label">${e(labels[4])}</span>
  <button type="button" id="choose" aria-labelledby="choose-label choose" aria-haspopup="listbox" aria-controls="choices" aria-expanded="false" data-clarity-mask="true">${e(ui(53))}</button>
- <div id="choices" role="listbox" tabindex="-1" aria-labelledby="choose-label" hidden>
- ${each(choices,(s,i)=>`<div role="option" id="choice-${i}" aria-selected="${i===0}">${e(s)}</div>`)}</div></div>
+ <div id="choices" data-clarity-mask="true" role="listbox" tabindex="-1" aria-labelledby="choose-label" hidden>
+ ${each(choices,(s,i)=>`<div data-clarity-mask="true" role="option" id="choice-${i}" aria-selected="${i===0}">${e(s)}</div>`)}</div></div>
  ${field(4)}${field(5)}${field(6)}
- <p id="error" role="alert" class="wide" hidden>${e(ui(46))}</p>
- <button class="btn wide" type="submit" disabled>${e(txt(113,2))}${icon('arrow')}</button></form>
+ <p id="error" role="alert" class="wide" hidden>${e(copy.validation_error_message)}</p>
+ <button class="btn wide" type="submit" data-clarity-mask="true" data-sending="${e(copy.submitting_button)}" disabled>${e(copy.submit_button)}${icon('arrow')}</button></form>
  <section id="prepared" hidden tabindex="-1" data-clarity-mask="true">
- ${h2(ui(47))}${p(ui(48))}<pre data-clarity-mask="true" tabindex="0"></pre>
- <div class="actions"><button class="btn" id="send-email" data-event="email_inquiry_click" data-base="${txt(305,1)}">${txt(305)}</button>
- <button class="btn" id="send-wa" data-event="whatsapp_click" data-base="${txt(299,2)}">${txt(305,2)}</button>
- <button class="textlink" type="button" id="copy">${ui(49)}</button></div>
+ <div id="result" role="status" aria-live="polite" hidden data-clarity-mask="true">
+ <p id="success" hidden>${e(copy.success_message)}</p>
+ <p id="limited" hidden>${e(copy.rate_limit_message)}</p>
+ <p id="fallback" hidden>${e(copy.fallback_error_message)}</p>
+ </div>
+ ${h2(ui(47))}<pre data-clarity-mask="true" tabindex="0"></pre>
+ <div class="actions"><button type="button" class="btn" id="send-email" data-clarity-mask="true" data-event="email_inquiry_click" data-base="${txt(305,1)}">${txt(305)}</button>
+ <button type="button" class="btn" id="send-wa" data-clarity-mask="true" data-event="whatsapp_click" data-base="${txt(299,2)}">${txt(305,2)}</button>
+ <button class="textlink" type="button" id="copy" data-clarity-mask="true">${ui(49)}</button></div>
  <p role="status" id="copied" data-ok="${ui(50)}" data-fallback="${ui(51)}"></p></section></div></div>`
 }
 function missing(){

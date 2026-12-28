@@ -9,6 +9,9 @@ node_modules/
 .env*
 .DS_Store
 *.log
+*.jsonl
+/public/api/_private/*
+!/public/api/_private/.htaccess
 *.pem
 *.key
 *.p12

@@ -21,11 +21,16 @@
   window.clarity=function(){(window.clarity.q=window.clarity.q||[]).push(arguments)}
   load('clarity.ms','/tag/'+cl)
  }
- const events=new Set(['whatsapp_click','inquiry_entry_click','email_inquiry_click','catalogue_download'])
- document.addEventListener('click',ev=>{
-  const name=ev.target.closest('[data-event]')?.dataset.event
+ const events=new Set(['whatsapp_click','inquiry_entry_click','email_inquiry_click','catalogue_download','generate_lead'])
+ function track(name){
   if(!events.has(name))return
   if(useGA)window.gtag('event',name)
   if(useClarity)window.clarity('event',name)
+ }
+ document.addEventListener('click',ev=>{
+  const name=ev.target.closest('[data-event]')?.dataset.event
+  if(name!=='generate_lead')track(name)
  },true)
+ // The confirmation carries no form fields, summary, URL or identifiers.
+ document.getElementById('inquiry')?.addEventListener('generate_lead',()=>track('generate_lead'))
 })()
