@@ -2,6 +2,7 @@ Options -Indexes -MultiViews
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 RewriteEngine On
+RewriteRule ^api/_private(?:/|$) - [F,NC]
 RewriteRule "(^|/)\.(git|htaccess)(/|$)" - [F,NC]
 RewriteCond %{HTTP_HOST} ^www\.klarvac\.com(?::[0-9]+)?$ [NC,OR]
 RewriteCond %{HTTPS} !=on
@@ -15,4 +16,4 @@ AddType image/svg+xml .svg
 Header always set X-Frame-Options "SAMEORIGIN"
 Header always set X-Content-Type-Options "nosniff"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
-Header always set Content-Security-Policy "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'none'; style-src 'self'; font-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.clarity.ms; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com"
+Header always set Content-Security-Policy "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'; style-src 'self'; font-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.clarity.ms; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com"

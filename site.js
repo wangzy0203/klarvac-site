@@ -144,8 +144,9 @@
  })
 
  function inquiry(){
-  const form=$('#inquiry'),fields=all('input,textarea',form),summary=$('#prepared'),pre=$('pre',summary),alert=$('#error'),feedback=$('#copied')
+  const form=$('#inquiry'),fields=all('[data-label]',form),summary=$('#prepared'),pre=$('pre',summary),alert=$('#error'),feedback=$('#copied')
   const choose=$('#choose'),list=$('#choices'),options=all('[role=option]',list),prefill=$('#prefill')
+  const submit=$('button[type=submit]',form),label=submit.firstChild,idle=label.textContent,result=$('#result')
   const search=new URLSearchParams(location.search)
   const selection=search.get('model')||search.get('topic')
   let chosen=0,cursor=0
@@ -166,10 +167,13 @@
    if(mobile.matches)choose.parentElement.scrollIntoView({block:'center'})
    list.focus({preventScroll:true});highlight(chosen)
   }
-  function invalidate(){
-   summary.hidden=true
-   pre.textContent=''
+  function updateSummary(){
+   result.hidden=true
    feedback.textContent=''
+   const lines=fields.map(f=>[f.dataset.label,f.value.trim()])
+   summary.hidden=!lines.some(([,s])=>s)
+   lines.splice(4,0,[$('#choose-label').textContent,choose.textContent])
+   pre.textContent=summary.hidden?'':lines.filter(([,s])=>s).map(r=>r.join(': ')).join('\n')
   }
   function select(i,initial=false){
    chosen=i
@@ -177,7 +181,7 @@
    options.forEach((o,j)=>o.setAttribute('aria-selected',String(i===j)))
    prefill.hidden=!initial
    if(initial)prefill.textContent=prefill.dataset.format.replace('{SELECTION}',choose.textContent)
-   close(!initial);invalidate()
+   close(!initial);updateSummary()
   }
   const matched=options.findIndex(o=>o.textContent.toLowerCase()===selection?.trim().toLowerCase())
   if(matched>0)select(matched,true)
@@ -192,19 +196,40 @@
    if(Object.hasOwn(actions,ev.key)){ev.preventDefault();actions[ev.key]()}
   })
   for(const f of fields){
-   f.addEventListener('input',()=>{invalidate();f.removeAttribute('aria-invalid')})
+   f.addEventListener('input',()=>{updateSummary();f.removeAttribute('aria-invalid')})
   }
-  form.addEventListener('submit',ev=>{
+  form.addEventListener('submit',async ev=>{
    ev.preventDefault()
-   invalidate()
+   if(submit.disabled)return
+   updateSummary()
    const invalid=fields.filter(f=>!f.validity.valid||(f.required&&!f.value.trim())||(f.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value)))
    fields.forEach(f=>f.setAttribute('aria-invalid',String(invalid.includes(f))))
    alert.hidden=!invalid.length
    if(invalid.length){invalid[0].focus();return}
-   const lines=fields.map(f=>[f.dataset.label,f.value.trim()])
-   lines.splice(4,0,[$('#choose-label').textContent,choose.textContent])
-   pre.textContent=lines.filter(([,s])=>s).map(r=>r.join(': ')).join('\n')
-   summary.hidden=false
+   const body=new URLSearchParams(new FormData(form))
+   body.set('model',choose.textContent)
+   close()
+   for(const control of form.elements)control.disabled=true
+   label.textContent=submit.dataset.sending
+   const controller=new AbortController()
+   const timeout=setTimeout(()=>controller.abort(),20000)
+   let sent=false,limited=false
+   try{
+    const response=await fetch(form.action,{method:'POST',mode:'same-origin',redirect:'error',body,signal:controller.signal})
+    limited=response.status===429
+    sent=response.status===200&&(await response.json())?.ok===true
+   }catch{
+    // Network errors, timeouts and non-JSON responses leave the manual options available.
+   }finally{
+    clearTimeout(timeout)
+    for(const control of form.elements)control.disabled=false
+    label.textContent=idle
+   }
+   $('#success').hidden=!sent
+   $('#limited').hidden=!limited
+   $('#fallback').hidden=sent
+   result.hidden=false
+   if(sent)form.dispatchEvent(new Event('generate_lead'))
    summary.focus({preventScroll:true});summary.scrollIntoView({block:'start'})
   })
   async function copy(){
@@ -225,7 +250,7 @@
   $('#send-wa').addEventListener('click',ev=>{
    window.open(ev.currentTarget.dataset.base+'?text='+encodeURIComponent(pre.textContent),'_blank','noopener,noreferrer')
   })
-  $('button[type=submit]',form).disabled=false
+  submit.disabled=false
  }
  if($('#inquiry'))inquiry()
 })()
