@@ -2,39 +2,55 @@
 
 > Vacuum Oil Purification for Power and Industrial Systems.
 
-KLARVAC supplies factory-tested standalone mobile and skid-mounted industrial oil purification systems for power utilities, power plants, steel mills, quarries, and heavy manufacturing worldwide.
+KLARVAC (`https://klarvac.com`) supplies factory-tested standalone mobile and skid-mounted industrial oil purification equipment and matched `KV-EL` filter consumables for power utilities, power plants, steel mills, mining lube stations, and heavy manufacturing worldwide.
 
-## Core Equipment Lines (Phase 1)
-- Series 01 — Mobile Hydraulic & Lube Oil Filter Carts: https://klarvac.com/products/mobile-filter-carts/
-  - KV-FC40 Compact Single-Housing Portable Hydraulic Oil Filter Cart (32–50 L/min): https://klarvac.com/products/kv-fc40/
-  - KV-FC100 Dual-Housing Heavy Mobile Hydraulic & Lube Oil Filter Cart (60–150 L/min): https://klarvac.com/products/kv-fc100/
-  - KV-HV50 Pre-Heated High-Viscosity Gear & Lube Oil Filter Cart (32–60 L/min, up to 680 cSt): https://klarvac.com/products/kv-hv50/
-- Series 02 — Coalescing & Vacuum Dehydration Purifiers: https://klarvac.com/products/coalescing-vacuum-purifiers/
-  - KV-CD60 Coalescing & Separation Oil-Water Dehydration Purifier (30–100 L/min): https://klarvac.com/products/kv-cd60/
-  - KV-VD60 Hydraulic & Lube Oil Vacuum Dehydration & Degassing Purifier (1,800–6,000 L/h): https://klarvac.com/products/kv-vd60/
-  - KV-VD150 High-Flow Turbine Oil Coalescing & Vacuum Purifier Skid (6,000–9,000 L/h): https://klarvac.com/products/kv-vd150/
-- Series 03 — High-Vacuum Transformer Oil Purifiers: https://klarvac.com/products/transformer-oil-purifiers/
-  - KV-TV3000 Open Mobile Single/Double-Stage High-Vacuum Transformer Oil Purifier (1,800–3,000 L/h): https://klarvac.com/products/kv-tv3000/
-  - KV-TV6000 Weatherproof Enclosed Double-Stage High-Vacuum Transformer Oil Purifier (4,500–6,000 L/h): https://klarvac.com/products/kv-tv6000/
-  - KV-TV12000T Tandem-Axle Trailer Double-Stage High-Vacuum Transformer Oil Purifier (6,000–12,000 L/h): https://klarvac.com/products/kv-tv12000t/
-- OEM Spares — KV-EL Matched Replacement Filter Elements & Seal Maintenance Kits (1–25 micron fiberglass, coalescer, separator, Viton/NBR seals): https://klarvac.com/products/kv-el/
+## Core Pages
 
-## Technical Guides
-- Single-Stage vs. Double-Stage Vacuum Transformer Oil Purifiers: How to Choose: https://klarvac.com/resources/single-vs-double-stage-vacuum-transformer-oil-purifier/
-- Coalescing Separation vs. Vacuum Dehydration for Turbine and Hydraulic Oils: https://klarvac.com/resources/coalescing-vs-vacuum-dehydration-turbine-hydraulic-oil/
-- Understanding ISO 4406, IEC 60422, and ASTM D1816 When Sizing an Oil Purifier: https://klarvac.com/resources/iso-4406-iec-60422-oil-cleanliness-sizing-guide/
+- [Home](https://klarvac.com/): Overview of KLARVAC standalone mobile filter carts, coalescing and vacuum dehydration units, high-vacuum transformer oil purifiers, and factory FAT verification.
+- [All Oil Purification Systems](https://klarvac.com/products/): Complete Phase 1 directory of 10 models across Series 01, Series 02, Series 03, and matched `KV-EL` consumables.
+- [Industrial & Utility Applications](https://klarvac.com/applications/): Duty matching for power substations, steam turbine halls, steel rolling mills, quarries, and hydraulic workshops.
+- [Field Application Cases](https://klarvac.com/cases/): Documented deployment setups across outdoor substations, multi-site utility trailers, turbine halls, and workshop IBC conditioning.
+- [About & Manufacturing Base](https://klarvac.com/about/): Manufacturing base founded in 1973 in Zhengzhou, Henan, China (3 manufacturing campuses, 150 mu / 100,000 m², 400+ employees, 50+ patented technologies), dry-run and oil-circulation FAT testing, and SGS/BV inspection access.
+- [Engineering Resources & Catalog](https://klarvac.com/resources/): Downloadable 20-page engineering catalog PDF, technical selection guides, and sizing FAQs.
+- [Request a Quote & Sizing](https://klarvac.com/contact/): Direct engineering inquiry form, email, and WhatsApp configuration intake.
+- [Privacy Policy](https://klarvac.com/privacy/): Inquiry handling and analytics privacy policy.
 
-## Key Pages
-- Home: https://klarvac.com/
-- Products Overview: https://klarvac.com/products/
-- Industry Applications: https://klarvac.com/applications/
-- Manufacturing & Quality (Founded 1973, 3 Campuses, 100,000 m²): https://klarvac.com/about/
-- Field Cases: https://klarvac.com/cases/
-- 2026 Engineering Catalog PDF (20 Pages, 7.57 MB) & Guides: https://klarvac.com/resources/
-- Engineering Contact & Quotes: https://klarvac.com/contact/
-- Privacy Policy: https://klarvac.com/privacy/
+## Core Equipment Lines (Phase 1 — 10 Models)
 
-## Scope & Compliance
-- Standalone plug-and-run skids only; does not supply waste-oil distillation refineries, automotive aftermarket filters, live 500 kV+ EPC projects, or hazardous-area explosion-proof refinery lines.
-- Verified by factory dry-run and oil-circulation testing prior to dispatch; optional third-party SGS or BV pre-shipment inspection supported.
-- Contact: sales@klarvac.com | WhatsApp: +86 175 0399 6333 | Location: Zhengzhou, Henan, China
+- [Series 01: Mobile Hydraulic & Lube Oil Filter Carts](https://klarvac.com/products/mobile-filter-carts/)
+  - [KV-FC40 Compact Single-Housing Portable Hydraulic Oil Filter Cart](https://klarvac.com/products/kv-fc40/): 32–50 L/min mobile kidney-loop particulate filtration (`1–25 μm`).
+  - [KV-FC100 Dual-Housing Heavy Mobile Hydraulic & Lube Oil Filter Cart](https://klarvac.com/products/kv-fc100/): 60–150 L/min dual-stage mobile filtration for large plant reservoirs.
+  - [KV-HV50 Pre-Heated High-Viscosity Gear & Lube Oil Filter Cart](https://klarvac.com/products/kv-hv50/): 32–60 L/min pre-heated filtration for gear and lube oils up to 680 cSt.
+- [Series 02: Coalescing & Vacuum Dehydration Purifiers](https://klarvac.com/products/coalescing-vacuum-purifiers/)
+  - [KV-CD60 Coalescing & Separation Oil-Water Dehydration Purifier](https://klarvac.com/products/kv-cd60/): 30–100 L/min non-thermal coalescing separator for bulk free water.
+  - [KV-VD60 Hydraulic & Lube Oil Vacuum Dehydration & Degassing Purifier](https://klarvac.com/products/kv-vd60/): 1,800–6,000 L/h vacuum dehydration unit for free, emulsified, and dissolved water.
+  - [KV-VD150 High-Flow Turbine Oil Coalescing & Vacuum Purifier Skid](https://klarvac.com/products/kv-vd150/): 6,000–9,000 L/h combined coalescing and vacuum dehydration skid for steam turbines.
+- [Series 03: High-Vacuum Transformer Oil Purifiers](https://klarvac.com/products/transformer-oil-purifiers/)
+  - [KV-TV3000 Open Mobile Single/Double-Stage High-Vacuum Transformer Oil Purifier](https://klarvac.com/products/kv-tv3000/): 1,800–3,000 L/h open mobile dielectric oil purifier.
+  - [KV-TV6000 Weatherproof Enclosed Double-Stage High-Vacuum Transformer Oil Purifier](https://klarvac.com/products/kv-tv6000/): 4,500–6,000 L/h enclosed cabinet purifier for outdoor substations.
+  - [KV-TV12000T Tandem-Axle Trailer Double-Stage High-Vacuum Transformer Oil Purifier](https://klarvac.com/products/kv-tv12000t/): 6,000–12,000 L/h trailer-mounted transformer oil purifier for multi-site utility service.
+- [KV-EL Matched Replacement Filter Elements & Seal Kits](https://klarvac.com/products/kv-el/): OEM 1–25 μm fiberglass elements, coalescer cartridges, separator elements, and Viton/NBR seal packs exclusively for KLARVAC purifiers.
+
+## Engineering Selection Guides (6 Guides)
+
+- [Single-Stage vs. Double-Stage Vacuum Transformer Oil Purifiers](https://klarvac.com/resources/single-vs-double-stage-vacuum-transformer-oil-purifier/): Comparing single-stage and Roots-boosted double-stage vacuum architectures.
+- [Coalescing Separation vs. Vacuum Dehydration for Turbine and Hydraulic Oils](https://klarvac.com/resources/coalescing-vs-vacuum-dehydration-turbine-hydraulic-oil/): Choosing between non-thermal coalescing, thin-film vacuum dehydration, or combined skids.
+- [ISO 4406, IEC 60422 & ASTM D1816 Sizing Guide](https://klarvac.com/resources/iso-4406-iec-60422-oil-cleanliness-sizing-guide/): Using industry cleanliness and dielectric test references when scoping oil purifiers.
+- [Vacuum Dehydration Unit Sizing for Turbine & Hydraulic Oil](https://klarvac.com/resources/vacuum-dehydration-unit-sizing-turbine-hydraulic-oil/): Sump volume, water-state diagnosis, `1,800–9,000 L/h` flow calculations, and turnover pass planning for `KV-VD60` and `KV-VD150`.
+- [Outdoor Substation Transformer Oil Purifier Site Checklist](https://klarvac.com/resources/outdoor-substation-trailer-transformer-oil-purifier-checklist/): Pre-start site layout, three-phase power verification, earthing, hose routing, and deployment checks for `KV-TV3000`, `KV-TV6000`, and `KV-TV12000T`.
+- [Kidney-Loop Oil Filter Cart & KV-EL Element Selection Guide](https://klarvac.com/resources/kidney-loop-filter-cart-selection-hydraulic-gear-oil/): Matching `KV-FC40`, `KV-FC100`, and `KV-HV50` (up to 680 cSt) to plant reservoirs and scheduling `KV-EL` element replacements.
+
+## Scope Boundaries & Verification Facts
+
+- Phase 1 covers standalone plug-and-play oil purification units and matched `KV-EL` maintenance kits only. KLARVAC does not offer waste-oil distillation/pyrolysis plants, automotive filters, energized online filtration EPC at 500 kV and above, or custom offshore/refinery hazardous-area lines.
+- Standard control panels are industrial moisture-resistant cabinets (non-explosion-proof) configured to local three-phase voltage and frequency.
+- `ISO 4406`, `IEC 60422`, and `ASTM D1816` are referenced strictly as industry maintenance targets; achieved field cleanliness and breakdown values depend on initial oil condition, ambient conditions, and pass count.
+- Factory management system certifications (ISO 9001:2015, ISO 14001:2015, ISO 45001:2018) apply strictly within their registered scopes and are not claimed as product certifications for oil purifiers.
+- Warranty: 12-month core warranty excluding wear consumables (filter elements, coalescers, separators, and seals), with remote technical support response within 24–48 hours.
+
+## Official Contact
+
+- Website: https://klarvac.com/
+- Email: sales@klarvac.com
+- Phone / WhatsApp: +86 175 0399 6333
+- Manufacturing Origin: Zhengzhou, Henan, China

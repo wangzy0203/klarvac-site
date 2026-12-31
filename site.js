@@ -158,7 +158,7 @@
    return products.find(row=>row.some(alias=>alias.toLowerCase()===key))?.[0]||''
   }
   const search=new URLSearchParams(location.search)
-  product.value=infer(search.get('model'))||infer(search.get('series'))
+  product.value=infer(search.get('model'))||infer(search.get('series'))||infer(search.get('product'))
   if(!product.value&&document.referrer){
    const ref=new URL(document.referrer)
    if(ref.origin===location.origin)product.value=infer(ref.pathname)
