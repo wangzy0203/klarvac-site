@@ -1,4 +1,4 @@
-import {txt,ui,brand,domain,slogan,phone,place,email,nav,links,pages,host,dimensions,wa,whatsApp,contact,quote,pdf,downloadText,models,faq,articles} from './data.mjs'
+import {txt,ui,brand,domain,slogan,phone,place,email,nav,links,pages,host,dimensions,wa,whatsApp,contact,quote,pdf,downloadText,models,faq,articles,overview} from './data.mjs'
 import assert from 'node:assert/strict'
 
 export function e(s){
@@ -79,28 +79,30 @@ function crumbs(page){
 function schema(page){
  const publisher={'@type':'Organization',name:brand,legalName:brand,url:host+'/',logo:host+'/apple-touch-icon.png',email,telephone:phone}
  const type=(t)=>({'@type':t,name:page.title,url:page.url,description:page.description})
- if(!page.idx)return [publisher,{...type('WebSite'),name:brand,publisher:{'@type':'Organization',name:brand}}]
+ const questions=items=>({...type('FAQPage'),mainEntity:items.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))})
+ if(!page.idx)return [publisher,{...type('WebSite'),name:brand,publisher:{'@type':'Organization',name:brand}},questions(overview.faq)]
  const trail={'@type':'BreadcrumbList',itemListElement:crumbs(page).map(([name,url],i)=>({'@type':'ListItem',position:i+1,name,item:host+url}))}
  const a=articles.find(a=>a.path===page.path)
- if(a)return [trail,{...type('Article'),headline:a.title,author:publisher,publisher,datePublished:a.date,dateModified:a.date,image:share,mainEntityOfPage:page.url}]
- if(page.idx===18)return [trail,{...type('FAQPage'),mainEntity:faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}]
+ if(a)return [trail,{...type('Article'),headline:a.title,author:publisher,publisher,datePublished:a.date,dateModified:a.date,image:share,mainEntityOfPage:page.url},...(a.faq?[questions(a.faq)]:[])]
+ if(page.idx===18)return [trail,questions(faq)]
  return [trail,type('WebPage')]
 }
 function meta(page){
  const revision=page.path===contact?'?v=20261228-form4':''
+ const styles=page.path==='/'||page.path==='/resources/'||articles.some(a=>a.path===page.path&&a.faq)?'?v=20261231':revision
  const tags={title:page.title,description:page.description,image:share,'image:width':'1200','image:height':'630','image:alt':txt(70),url:page.url,type:articles.some(x=>x.path===page.path)?'article':'website',site_name:brand,locale:'en_US'}
  return `<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
  <meta name="theme-color" content="#1D4233"><meta http-equiv="x-dns-prefetch-control" content="off">
  <title>${e(page.title)}</title>
  <meta name="description" content="${e(page.description)}">
- ${page.idx===24?'<meta name="robots" content="noindex">':`<link rel="canonical" href="${page.url}">`}
+ ${page.path==='/404.html'?'<meta name="robots" content="noindex">':`<link rel="canonical" href="${page.url}">`}
  ${each(Object.entries(tags),([k,v])=>`<meta property="og:${k}" content="${e(v)}">\n`)}
  <meta name="twitter:card" content="summary_large_image">
  ${each(['title','description','image','image:alt'],k=>`<meta name="twitter:${k}" content="${e(tags[k])}">`)}
  <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon-simplified.svg" type="image/svg+xml">
  <link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
  <link rel="preload" as="font" type="font/woff2" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" crossorigin>
- <link rel="stylesheet" href="/site.css${revision}"><script defer src="/site.js${revision}"></script><script defer src="/analytics-config.js${revision}"></script>
+ <link rel="stylesheet" href="/site.css${styles}"><script defer src="/site.js${page.path===contact?'?v=20261231':''}"></script><script defer src="/analytics-config.js${revision}"></script>
  <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':schema(page)}).replaceAll('<','\\u003c')}</script>`
 }
 export function render(page,body){

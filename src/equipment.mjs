@@ -1,23 +1,37 @@
-import {catalog,models,categories,values,txt,ui,rows,pairs,contact,wa,quote,nav} from './data.mjs'
+import {overview,guides,catalog,models,categories,values,txt,ui,rows,pairs,contact,wa,quote,nav} from './data.mjs'
 import {img,link,btn,dl,e,each,icon,p,h2,h3,intro,head,metrics,cards,figure,key,table,asset,chat,modelLink} from './parts.mjs'
+import {inline,referenceTable,questions} from './engineering.mjs'
 export function banner(hub=false){
  const [title,body,label]=hub?values(253):[txt(111),txt(112),txt(113)]
  return `<section class="catalog wrap">${img('catalog',title)}<div>${h2(title)}${p(body)}<div class="actions">${dl(label,'btn')}${hub?'':link(contact,txt(113,2),'textlink','arrow')}</div></div></section>`
 }
 export function home(){
+ const [series,matrix,duty,factory,scope]=overview.sections
+ const [start,selection,comparison]=series.blocks
+ const [capacity,specs]=matrix.blocks
+ const uses=[[guides[1],'kv-tv6000-8'],[guides[0],'kv-vd150-6'],[guides[2],'kv-fc100-8']]
  return `<section class="hero">
  <div class="floor"><i></i></div>
  <div class="statement">
- <h1>${e(txt(70)).replace(' Dielectric','<br> Dielectric').replace(' Recovery','<br> Recovery')}</h1>
- ${p(txt(71))}${btn(txt(72,1),txt(72))}${dl(txt(73))}
+ <h1>${e(overview.title)}</h1>
+ ${p(overview.lead)}${btn(txt(72,1),txt(72))}${dl(txt(73))}
  </div>
  <div class="plinth">${img(key(txt(74)),models[6].code+' '+models[6].name,'','',true)}</div></section>
- <section class="wrap band">${head(txt(77),txt(78))}
- <div class="lineup">${each(rows(80,4),([title,codes,body,path],i)=>`<a href="${path}"><div class="still">${img(models[[1,5,7,9][i]].images[0]+'-sm',title)}</div>${h3(title)}<span class="micro">${e(codes)}</span>${p(body)}${icon('arrow')}</a>`)}</div></section>
- <section class="wrap band dark factory-home"><span class="kicker">${e(txt(86))}</span>${head(txt(87),txt(88))}
+ <section class="wrap band series-home">
+ <div class="section-head">${h2(series.title)}<div>${p(start.p)}${p(selection.p)}</div></div>
+ <div class="lineup">${each(rows(80,4),([title,,,path],i)=>`<a href="${path}"><div class="still">${img(models[[1,5,7,9][i]].images[0]+'-sm',title)}</div>${h3(title)}${icon('arrow')}</a>`)}</div>
+ ${referenceTable(comparison.table,series.title)}</section>
+ <section class="wrap band pale">${head(matrix.title,capacity.p)}${referenceTable(specs.table,matrix.title,true)}</section>
+ <section class="wrap band duty-home">${head(duty.title,duty.blocks[0].p)}
+ <ul class="duties-home">${each(duty.blocks[1].ul,(item,i)=>{
+  const [guide,photo]=uses[i]
+  return `<li>${img(photo,item[0].strong)}<p>${inline(item)}</p>${link(guide.path,ui(40),'textlink','arrow')}</li>`
+ })}</ul>${link('/cases/',txt(108),'textlink','arrow')}</section>
+ <section class="wrap band dark factory-home"><span class="kicker">${e(txt(86))}</span>${head(factory.title,factory.blocks[0].p)}
  ${metrics(pairs(values(89)))}<div class="factory-grid">${each(rows(91,4),r=>figure(r))}</div>
- ${cards(rows(96,3))}${btn('/about/',txt(99))}</section>
- <section class="wrap band">${h2(txt(102))}<div class="stories">${each(rows(104,4),([name,raw,body])=>`<a href="/cases/">${img(key(raw),body)}${h3(name)}${p(body)}</a>`)}</div>${link('/cases/',txt(108),'textlink','arrow')}</section>
+ <div class="inspection">${p(factory.blocks[1].p)}${btn('/about/',txt(99))}</div></section>
+ <section class="wrap band pale scope-home">${head(scope.title,scope.blocks[0].p)}</section>
+ <section class="wrap band faq">${questions(overview)}</section>
  ${banner()}`
 }
 function modelCard(m){

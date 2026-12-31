@@ -1,6 +1,7 @@
 import {txt,values,ui,inquiryCopy as copy,rows,pairs,bold,wa,models,catalog,categories,pages,applications,anchors,credentialGroups,faq,articles,links,contact,nav} from './data.mjs'
 import {img,link,btn,dl,e,each,icon,p,h2,h3,intro,head,metrics,cards,figure,key,table,asset,chat,topicLink} from './parts.mjs'
 import {home,products,category,product,banner} from './equipment.mjs'
+import {engineeringGuide,copy as guideCopy} from './engineering.mjs'
 
 const modelPath=code=>models.find(m=>m.code===code).path
 function applicationPage(){
@@ -37,16 +38,17 @@ function cases(){
  return intro(txt(235),txt(236))+`<div class="wrap stories">${each(rows(238,8),([name,raw,code,body],i)=>`<a href="${modelPath(code)}">${img(key(raw),body,'','',!i)}
  <span class="kicker">${code}${icon('rise')}</span>${h2(name)}${p(body)}</a>`)}</div>`
 }
-const guides=['kv-tv3000-8','kv-vd150-6','kv-fc100-8']
+const guides=['kv-tv3000-8','kv-vd150-6','kv-fc100-8','kv-vd150-7','kv-tv12000t-9','kv-fc100-9']
 function resources(){
  return intro(txt(252))+banner(true)+`<section class="wrap band guides">
- ${each(articles,(a,i)=>`<a href="${a.path}">${img(guides[i],a.title)}<span class="kicker">${e(a.category)}</span>${h2(a.title)}<span class="textlink">${ui(40)}${icon('arrow')}</span></a>`)}
+ ${each(articles,(a,i)=>`<a href="${a.path}">${img(guides[i],a.cardTitle||a.title)}<span class="kicker">${e(a.category)}</span>${a.summary?`<h2>${guideCopy(a.cardTitle)}</h2><p>${guideCopy(a.summary)}</p>`:h2(a.title)}<span class="textlink">${ui(40)}${icon('arrow')}</span></a>`)}
  </section><section class="wrap band pale faq">${h2(txt(252).split(' & ').at(-1))}
  ${each(faq,([q,a])=>`<details><summary>${e(q)}</summary>${p(a)}</details>`)}</section>`
 }
 const prose=items=>each(items,([t,b])=>h2(t)+p(b))
 function guide(i){
  const a=articles[i]
+ if(a.faq)return engineeringGuide(a,guides[i])
  return `<article class="wrap reading"><span class="kicker">${e(a.category)}</span><h1>${e(a.title)}</h1><time datetime="${a.date}">${a.date} · ${a.time}</time>
  <div class="prose">${p(a.intro)}${img(guides[i],a.title,'','',true)}${prose(a.sections)}
  <div class="actions">${btn(contact,txt(113,2))}${link('/resources/',ui(39),'textlink','arrow')}</div></div></article>`
@@ -104,12 +106,14 @@ function inquiry(){
  <p role="status" id="copied" data-ok="${ui(50)}" data-fallback="${ui(51)}"></p></section></div></div>`
 }
 function missing(){
- return `<section class="wrap missing"><div><span class="kicker">404</span><h1>${pages[24].label}</h1>${p(ui(42))}
+ return `<section class="wrap missing"><div><span class="kicker">404</span><h1>${pages.at(-1).label}</h1>${p(ui(42))}
  <div class="actions">${btn('/',ui(41))}${link('/products/',ui(41,1),'textlink','arrow')}${link(contact,ui(41,2),'textlink','arrow')}${dl(txt(134))}</div></div>${img('kv-fc100-1-sm',models[1].name)}</section>`
 }
 export function content(i){
  if(i>=2&&i<=4)return category(i-2)
  if(i>=5&&i<=14)return product(i-5)
- if(i>=19&&i<=21)return guide(i-19)
- return ({0:home,1:products,15:applicationPage,16:about,17:cases,18:resources,22:inquiry,23:privacy,24:missing})[i]()
+ const index=articles.findIndex(a=>a.path===pages[i].path)
+ if(index!==-1)return guide(index)
+ if(pages[i].path==='/404.html')return missing()
+ return ({0:home,1:products,15:applicationPage,16:about,17:cases,18:resources,22:inquiry,23:privacy})[i]()
 }

@@ -2,7 +2,7 @@ import {mkdirSync,rmSync,cpSync,readFileSync,writeFileSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {fileURLToPath} from 'node:url'
 import assert from 'node:assert/strict'
-import {pages,pdf,host,llms,fullText,date} from './src/data.mjs'
+import {pages,pdf,host,fullText} from './src/data.mjs'
 import {render} from './src/parts.mjs'
 import {content} from './src/pages.mjs'
 
@@ -12,9 +12,9 @@ const html=pages.map(p=>render(p,content(p.idx)))
 assert.ok(!/\b(?:undefined|NaN|null)\b|\[object Object\]|,\/contact\//.test(html.join('')))
 const sitemap=`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.slice(0,-1).map(p=>`  <url><loc>${p.url}</loc><lastmod>${date}</lastmod></url>`).join('\n')}
+${pages.slice(0,-1).map(p=>`  <url><loc>${p.url}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n')}
 </urlset>\n`
-for(const [file,data] of Object.entries({'sitemap.xml':sitemap,'llms.txt':llms,'llms-full.txt':fullText(),'robots.txt':`User-agent: *\nAllow: /\nSitemap: ${host}/sitemap.xml\n`}))writeFileSync('public/'+file,data)
+for(const [file,data] of Object.entries({'sitemap.xml':sitemap,'llms-full.txt':fullText(),'robots.txt':`User-agent: *\nAllow: /\nSitemap: ${host}/sitemap.xml\n`}))writeFileSync('public/'+file,data)
 rmSync('dist',{recursive:true,force:true})
 const rules='api/_private/.htaccess'
 cpSync('public','dist',{recursive:true,filter:f=>!f.endsWith('.DS_Store')&&
